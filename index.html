@@ -1,0 +1,920 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Seberapa jauh luar angkasa?</title>
+<meta name="description" content="Mundur 13,8 miliar tahun ke masa lalu, dari Bumi sampai batas alam semesta yang bisa diamati manusia, dengan skala sebenarnya.">
+<meta property="og:title" content="Seberapa jauh luar angkasa?">
+<meta property="og:description" content="Mundur 13,8 miliar tahun ke masa lalu, dari Bumi sampai batas alam semesta yang bisa diamati manusia, dengan skala sebenarnya.">
+<script>
+/* Di PC, halaman selalu digambar pada ukuran 2040 x 1022 piksel lalu diskalakan ke lebar layar, supaya posisi awalnya sama di semua monitor. */
+(()=>{const BW=2040,MINH=1022;
+if(window.name.startsWith('sjla:')){const k=+window.name.slice(5)||1,d=window.devicePixelRatio||1;try{Object.defineProperty(window,'devicePixelRatio',{configurable:true,get:()=>Math.min(3,d*k)})}catch(_){}return}
+if(innerWidth<900||matchMedia('(pointer:coarse)').matches)return;
+const K=()=>Math.min(innerWidth/BW,innerHeight/MINH);
+document.write('<style>html,body{margin:0;height:100%;overflow:hidden;background:#030a18}#sjla{position:fixed;left:0;top:0;border:0;background:#030a18;transform-origin:0 0}</style></head><body><iframe id="sjla" title="Seberapa jauh luar angkasa?" name="sjla:'+K().toFixed(3)+'" allow="clipboard-write"></iframe><!-'+'-');
+const go=()=>{const f=document.getElementById('sjla');if(!f)return;
+const fit=()=>{const k=K();f.style.width=Math.ceil(innerWidth/k)+'px';f.style.height=Math.ceil(innerHeight/k)+'px';f.style.transform='scale('+k+')'};
+fit();addEventListener('resize',fit);f.addEventListener('load',()=>{try{f.contentWindow.focus();const t=f.contentDocument.getElementById('track');t&&t.focus()}catch(_){}});f.src=location.pathname+'?tampilan=1'};
+document.addEventListener('DOMContentLoaded',go)})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#030a18;--ink:#eef1f8;--dim:#98a2b8;--faint:#5d6680;--acc:#ffcf5a;--sky:#9fd3ff;--line:rgba(190,210,255,.16);--py:52%}
+*{box-sizing:border-box;min-width:0}#track:focus{outline:none}@media(min-width:1800px){.hero h1 em{white-space:nowrap}}
+html,body{margin:0;height:100%;overflow:hidden;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;transition:background-color 1.6s ease}
+h1,h2,.serif{font-family:"Instrument Serif",Georgia,serif;font-weight:400;letter-spacing:-.01em}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+#hb .auto,#mbar{transition:box-shadow .4s,border-color .4s,background .4s}
+@media(min-width:1041px) and (min-height:481px){body.lit #hb .auto{border-color:#ffcf5a;animation:lit 1.5s ease-in-out infinite;box-shadow:0 0 22px 3px rgba(255,207,90,.55)}body.lit #hb .auto button{color:#fff}}
+@media(max-width:1040px),(max-height:480px){body.lit #mbar{border-color:#ffcf5a;animation:lit 1.5s ease-in-out infinite;box-shadow:0 0 22px 3px rgba(255,207,90,.55)}body.lit #mbar svg{color:#ffcf5a}body.lit #menu .auto{gap:12px;padding:12px 4px 8px}body.lit #menu .auto button:not(.on){color:#fff;background:rgba(255,207,90,.2);box-shadow:0 0 0 1.5px #ffcf5a,0 0 16px 3px rgba(255,207,90,.6);animation:litb 1.5s ease-in-out infinite}}
+@keyframes litb{0%,100%{background:rgba(255,207,90,.1);box-shadow:0 0 0 1.5px #ffcf5a,0 0 6px 0 rgba(255,207,90,.35)}50%{background:rgba(255,207,90,.32);box-shadow:0 0 0 1.5px #ffe08f,0 0 20px 6px rgba(255,207,90,.8)}}
+@keyframes lit{0%,100%{box-shadow:0 0 10px 1px rgba(255,207,90,.35)}50%{box-shadow:0 0 30px 7px rgba(255,207,90,.75)}}
+</style>
+
+<style>
+#sky{position:fixed;inset:0;width:100%;height:100%;pointer-events:none}
+/* cahaya tertua: titik kecil di kejauhan yang membesar sampai bagian akhir */
+#cmb{position:fixed;left:0;top:52%;width:0;height:0;border-radius:50%;opacity:0;pointer-events:none;transform:translate(-50%,-50%);background:radial-gradient(circle closest-side,rgba(255,196,140,.95),rgba(255,160,100,.62) 22%,rgba(214,110,70,.32) 48%,rgba(150,64,48,.12) 74%,transparent)}
+#cmb i{position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle closest-side,#fffaf0,rgba(255,232,200,.85) 16%,rgba(255,200,140,.25) 36%,transparent 56%)}
+#path{position:fixed;left:0;right:0;top:var(--py);height:1px;background:var(--line);pointer-events:none}
+#reticle{position:fixed;left:50%;top:calc(var(--py) - 9px);width:1px;height:19px;background:var(--acc);opacity:.7;pointer-events:none;z-index:5}
+#track{position:fixed;inset:0;overflow-x:auto;overflow-y:hidden;touch-action:pan-x;-webkit-overflow-scrolling:touch;scrollbar-width:none;overscroll-behavior:contain}
+#track::-webkit-scrollbar{display:none}
+#world{position:relative;height:100%}
+.hero{position:absolute;left:0;top:0;height:100%;display:flex;flex-direction:column;justify-content:center;padding:var(--pt,0) 6vw var(--pb,0);z-index:3;max-width:min(720px,100vw)}
+.hero h1{font-size:calc(clamp(40px,8vw,92px)*var(--k,1));line-height:.98;margin:0 0 calc(18px*var(--k,1))}
+.hero h1 em{color:var(--sky)}
+.hero h1,.hero p,.hero .go{text-shadow:0 2px 18px rgba(2,6,16,.85),0 0 3px rgba(2,6,16,.6)}
+.hero p{font-size:calc(17px*var(--k,1));color:#d3ddf0;max-width:30em;margin:0 0 calc(12px*var(--k,1))}
+.hero .credit{margin:calc(24px*var(--k,1)) 0 0;font-size:13px;color:#a9b6cf}.hero .credit a{color:#e3ebf8;text-underline-offset:3px}.hero .credit a:hover{color:var(--acc)}
+.tch{display:none}@media (hover:none) and (pointer:coarse),(max-width:640px){.tch{display:inline}.dsk{display:none}}
+.hero .go{margin-top:calc(20px*var(--k,1));font-size:15px;color:var(--acc);display:flex;gap:10px;align-items:center}
+.hero .go i{display:inline-block;font-style:normal;animation:nudge 1.6s ease-in-out infinite}
+@keyframes nudge{50%{transform:translateX(10px)}}
+</style>
+<canvas id="sky" aria-hidden="true"></canvas><div id="cmb" aria-hidden="true"><i></i></div>
+<div id="path" aria-hidden="true"></div>
+<div id="track" tabindex="0" aria-label="Alam semesta dengan skala sebenarnya. Gulir ke samping.">
+  <div id="world">
+    <section class="hero">
+      <div class="bab"><span>Bagian 1 dari 6</span><b><i class="pn">1. </i>Meninggalkan Bumi</b></div>
+      <h1>Seberapa jauh <em>luar angkasa</em>?</h1>
+      <p>Semua yang ada di sini digambar dengan skala sebenarnya. Sebagai awal, satu piksel sama dengan sepuluh kilometer, dan <span class="dsk">lengkungan biru itu adalah Bumi.</span><span class="tch">inilah Bumi di malam hari.</span></p>
+      <p>Jelajahi semua yang kita ketahui. Makin jauh kamu pergi, makin lampau pula masa yang kamu lihat.</p>
+      <div class="go"><span class="dsk">Gulir, geser, atau tekan tombol panah</span><span class="tch">Geser untuk menjelajah</span> <i>→</i></div>
+      <p class="credit">Terinspirasi dari <a href="https://joshworth.com/dev/pixelspace/pixelspace_solarsystem.html" target="_blank" rel="noopener">If the Moon Were Only 1 Pixel</a> karya Josh Worth.</p>
+    </section>
+  </div>
+</div>
+
+<style>
+.hud{position:fixed;z-index:10;pointer-events:none}
+.hud *{pointer-events:auto}
+#hl{top:16px;left:18px}
+#hl .sc{display:inline-block;font-size:13px;font-weight:600;color:#0b0b10;background:var(--acc);padding:3px 10px;border-radius:99px}
+#hr{top:12px;right:18px;text-align:right}
+#odo{font-family:"Instrument Serif",Georgia,serif;font-size:clamp(28px,4.4vw,44px);line-height:1.05;font-variant-numeric:tabular-nums}
+#hr{display:grid;grid-template-columns:auto auto;column-gap:16px;align-items:center}
+#odo,#odo2{grid-column:1}#obab{grid-column:2;grid-row:1/3;text-align:left;border-left:1px solid color-mix(in srgb,var(--tint,#9fd3ff) 45%,transparent);padding:4px 0 4px 16px;line-height:1.2;white-space:nowrap}
+#obab span{display:block;font-size:13px;color:var(--dim)}#obab b{display:block;font-weight:600;font-size:17px;color:var(--ink)}
+#obab2{display:none}
+@media(max-width:640px),(max-height:480px){#obab{display:none}#hr{grid-template-columns:auto}#hl{display:flex;align-items:center;gap:10px}#hl .sc{white-space:nowrap}
+#obab2{display:block;line-height:1.15;white-space:nowrap}#obab2 span{display:block;font-size:11.5px;color:var(--dim)}#obab2 b{display:block;font-weight:600;font-size:13px;color:var(--ink)}}
+@media(max-width:350px){#hl{gap:7px}#hl .sc{font-size:12px;padding-inline:8px}#obab2 b{font-size:12px}}
+.bab{display:flex;flex-direction:column;gap:2px;margin:0 0 calc(18px*var(--k,1))}.bab span{font-size:14px;color:var(--dim)}.bab b{font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-size:calc(clamp(32px,4vw,48px)*var(--k,1));line-height:1.05;color:var(--ink)}
+.hero .bab{margin-bottom:calc(16px*var(--k,1));text-shadow:0 2px 18px rgba(2,6,16,.85)}.hero .bab b{font-size:calc(clamp(24px,2.4vw,32px)*var(--k,1));color:var(--sky)}
+@media(max-height:480px){.bab,.hero .bab{flex-direction:row;align-items:baseline;gap:8px;margin-bottom:4px}.bab b,.hero .bab b{font-size:calc(22px*var(--k,1))}}
+#odo2{font-size:13px;color:var(--dim)}#odo2 b{font-weight:500;color:var(--ink)}
+#hb{left:0;right:0;bottom:14px;display:flex;flex-wrap:wrap;gap:10px 18px;justify-content:center;align-items:center;padding:0 12px}
+.pills,.auto{display:flex;gap:4px;background:color-mix(in srgb,var(--cb,#030a18) 72%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid color-mix(in srgb,var(--tint,#9fd3ff) 28%,transparent);transition:background-color 1.6s,border-color 1.6s;border-radius:99px;padding:4px}
+.pills button,.auto button{border:0;background:none;border-radius:99px;padding:8px 12px;min-height:36px;font-size:13px;color:var(--dim)}
+.pills button.on{background:color-mix(in srgb,var(--tint,#9fd3ff) 24%,transparent);color:var(--ink);transition:background-color 1.6s}
+.auto button.on{background:var(--acc);color:#0b0b10;font-weight:600}
+#msg{position:fixed;left:50%;bottom:72px;transform:translateX(-50%);z-index:10;font-size:14px;color:var(--ink);background:color-mix(in srgb,var(--cb,#030a18) 85%,transparent);border:1px solid var(--line);border-radius:12px;padding:8px 14px;max-width:min(92vw,520px);text-align:center;opacity:0;transition:opacity .4s;pointer-events:none}
+#msg.show{opacity:1}
+#prog{position:fixed;left:0;top:0;height:2px;background:var(--acc);z-index:11;width:0}
+@media(max-width:640px){.pills button{padding:8px 11px}.pills button,.auto button{min-height:44px}#hb{bottom:calc(10px + env(safe-area-inset-bottom));gap:8px}#hl{top:12px;left:14px}#hr{top:50px;left:14px;right:14px;text-align:left}#odo{font-size:28px}#odo2{font-size:12.5px}}@media(max-width:480px){#hr.zero{visibility:hidden}#odo{font-size:min(28px,8vw)}#odo,#odo2{white-space:nowrap}#hb{gap:6px}.auto button,.pills button{padding-inline:clamp(8px,3vw,12px)}}#msg{bottom:var(--bb,72px)!important}
+</style>
+<div id="prog"></div>
+<div class="hud" id="hl"><div class="sc" id="scale">1 piksel = 10 km</div><div id="obab2"><span>Bagian 1</span><b>Meninggalkan Bumi</b></div></div>
+<div class="hud" id="hr"><div id="odo">0 km</div><div id="odo2">dari permukaan Bumi</div><div id="obab"><span>Bagian 1</span><b>Meninggalkan Bumi</b></div></div>
+<div class="hud" id="hb">
+  <button id="mbar" aria-expanded="false" aria-controls="menu" aria-label="Bagian dan pilot otomatis"><span id="mname">1. Meninggalkan Bumi</span><span id="mmode"></span><svg width="22" height="22" viewBox="0 0 22 22" fill="currentColor" aria-hidden="true"><circle cx="4" cy="11" r="1.8"/><circle cx="11" cy="11" r="1.8"/><circle cx="18" cy="11" r="1.8"/></svg></button>
+  <div id="menu">
+    <nav class="pills" id="pills" aria-label="Bagian"></nav>
+    <div class="auto" role="group" aria-label="Pilot otomatis">
+      <button data-m="cruise">Jelajah</button><button data-m="warp">Warp</button><button data-m="light">Kecepatan cahaya</button>
+    </div>
+  </div>
+</div>
+<div id="msg" role="status"></div>
+
+<style>
+.o{position:absolute;top:var(--py);z-index:20}
+.b{position:absolute;border-radius:50%;transform:translate(-50%,-50%)}
+.earth canvas{position:absolute;inset:0;width:100%;height:100%;border-radius:50%}
+.earth{overflow:hidden;background:radial-gradient(circle at 85% 40%,#2f7fc8 0,#123d72 30%,#061733 55%,#040d20 80%);box-shadow:0 0 40px 14px rgba(110,180,255,.35),0 0 0 10px rgba(90,160,255,.12)}
+.moon{background:#0d0d0f;box-shadow:0 0 60px rgba(220,215,200,.08)}
+.sat{position:absolute;width:8px;height:8px;background:var(--sky);transform:translate(-50%,-50%) rotate(45deg)}
+.craft{position:absolute;width:9px;height:9px;background:var(--acc);transform:translate(-50%,-50%) rotate(45deg);box-shadow:0 0 12px var(--acc)}
+.craft::after{content:"";position:absolute;inset:-8px;border:1px solid var(--acc);opacity:.6;animation:ping 2.4s ease-out infinite}
+@keyframes ping{to{inset:-22px;opacity:0}}
+.star{position:absolute;border-radius:50%;transform:translate(-50%,-50%)}
+.gal{position:absolute;border-radius:50%;transform:translate(-50%,-50%) rotate(-24deg);filter:blur(1.5px)}
+.vline{position:absolute;top:0;bottom:0;width:0;border-left:1px dashed rgba(255,207,90,.45)}
+.orb{text-align:center}.orb svg{display:block;margin:0 auto;height:var(--ph);width:auto;overflow:visible}.orb i{display:block;margin-top:5px;font-style:normal;font-weight:400;font-size:12px;line-height:1.3;color:var(--dim);white-space:nowrap}
+.orbs{position:absolute;left:calc(var(--ox) + 14px);pointer-events:none}.orbs.up{display:none}.orbs.dn{--ph:54px;top:calc(52% + 24px);display:flex;flex-direction:column;gap:14px}
+.gpic{--ph:36px;display:flex;gap:22px;align-items:flex-end;position:absolute;left:10px;bottom:100%;padding-bottom:7px}.card .gpic .orb i{color:var(--dim);font-weight:400;font-size:11.5px;margin-top:3px}
+@media(max-width:899px){.gpic{--ph:32px;position:static;padding-bottom:5px;gap:18px}.card .gpic .orb i{font-size:11px}.card.g0 ul{gap:3px;margin-top:4px}}
+@media(max-width:899px) and (max-height:839px){.card.g0>s{display:none}}
+@media(max-height:560px){.gpic{display:none}.orbs.up{display:flex;gap:24px;left:calc(var(--ox) + 395px);bottom:calc(48% + 14px);align-items:flex-end;--ph:44px}.orbs.dn{flex-direction:row;gap:36px;--ph:46px;top:calc(52% + 18px)}}
+.zone{position:absolute;top:max(18%,var(--tt,0px));height:68%;border-radius:4px}
+.zone.belt{overflow:visible}.bf{position:absolute;left:0;top:-10%;height:120%;overflow:visible}
+.zone.haze{background:linear-gradient(90deg,transparent,rgba(150,190,255,.07) 6%,rgba(150,190,255,.07))}
+.zone.wall .zl{font-size:15px;line-height:1.35;color:#ffdcbd;white-space:normal;width:max-content;max-width:min(420px,calc(100vw - 44px))}
+.zone .zl{position:absolute;top:8px;left:12px;font-size:13px;color:var(--dim);white-space:nowrap}
+.card{position:absolute;width:210px;background:color-mix(in srgb,var(--cb,#030a18) 78%,transparent);background-clip:content-box;border-radius:0 6px 6px 0;padding-right:6px;border-left:1px solid rgba(230,235,255,.35);padding-left:10px;font-size:13px;line-height:1.4}
+.card.up{bottom:calc(100% - var(--py));display:flex;flex-direction:column;justify-content:flex-start}
+.card.dn{top:var(--py)}.card.sd{border-left:0}.card.cmp span,.grp.cmp li span{display:none}.card.cmp:not(.grp){width:max-content!important}.grp.cmp ul{gap:0;margin-top:0}.grp.cmp>s{display:none}.card{max-width:calc(100vw - 16px)}
+.card:not(.grp):has(>.pt){display:grid;grid-template-columns:44px minmax(0,1fr);column-gap:10px;align-items:start;width:256px}.card.up:not(.grp):has(>.pt){align-content:end}.pt{width:44px;height:44px;margin-top:2px}.pt[data-ring]{width:62px;height:44px}.card:not(.grp):has(>.pt[data-ring]){grid-template-columns:62px minmax(0,1fr);width:274px}.pt.pic{width:76px;height:50px;overflow:visible}.card:not(.grp):has(>.pic){grid-template-columns:76px minmax(0,1fr);width:290px}.grp .pt{float:left;margin-right:10px}
+.card b{display:block;font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-size:22px;line-height:1.1;color:var(--ink)}
+.card s{display:block;text-decoration:none;color:var(--acc);font-size:12.5px;margin:2px 0 3px;font-variant-numeric:tabular-nums}
+.card span{color:var(--dim)}
+.grp{width:min(300px,calc(100vw - 20px))}.grp ul{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:7px}.grp li{display:grid;grid-template-columns:1fr auto;column-gap:10px}.grp i{font-style:normal;color:var(--ink);font-weight:500}.grp em{font-style:normal;color:var(--acc);font-variant-numeric:tabular-nums}.grp li span{grid-column:1/-1;font-size:12.5px}
+.card.big{border:0;padding:0;text-align:right;width:260px;transform:translateY(-50%);top:var(--py)}
+.note{position:absolute;width:min(440px,80vw);transform:translateX(-50%);font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-size:clamp(22px,2.6vw,30px);line-height:1.2;color:#c3cbe0;text-align:center}
+.note.mod{width:min(900px,86vw);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 32px;text-align:left;font-family:Inter,system-ui,sans-serif;font-style:normal;font-size:15px;line-height:1.45}
+.note.mod b{display:block;font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-size:24px;line-height:1.15;color:var(--acc);margin-bottom:4px}
+@media(max-width:640px){.note.mod{grid-template-columns:minmax(0,1fr);gap:10px;font-size:14px;line-height:1.35;bottom:calc(var(--bb,0px) + 6px)}.note.mod b{font-size:20px;margin-bottom:1px}}
+@media(max-height:480px){.note.mod{bottom:var(--bb,0px);font-size:12.5px;line-height:1.3;gap:0 20px}.note.mod b{font-size:18px;margin-bottom:0}}
+.note.t{top:max(13%,var(--tt,0px))}.note.bt{bottom:max(13%,var(--bb,0px))}
+/* di HP, catatan ini berada tepat di bawah nama zonanya */
+@media(max-width:899px){.note.hp{left:var(--hx)!important;top:calc(max(18%,var(--tt,0px)) + 36px);bottom:auto!important;transform:none;text-align:left;width:min(440px,68vw)}}
+.gate{position:absolute;top:0;height:100%;display:flex;flex-direction:column;justify-content:center;padding:var(--pt,0) 5vw var(--pb,0)}
+.gate>*{max-width:min(30em,90vw)!important}.gate .x{font-family:"Instrument Serif",Georgia,serif;white-space:nowrap;font-size:calc(clamp(64px,11vw,150px)*var(--k,1));line-height:.9;color:var(--acc)}
+.gate h2{font-size:calc(clamp(34px,5vw,52px)*var(--k,1));line-height:1.05;margin:10px 0 14px}
+.gate p{font-size:calc(17px*var(--k,1));color:#c7d3ea;max-width:30em;margin:0 0 10px}
+.gate .k{font-size:14px;color:var(--dim)}
+.brk{position:absolute;top:calc(var(--py) - 34px);height:12px;border:1px solid var(--acc);border-bottom:0;min-width:2px}
+.brk em{position:absolute;bottom:18px;left:0;white-space:nowrap;font-size:12.5px;font-style:normal;color:var(--acc)}
+.end{position:absolute;top:0;height:100%;display:flex;flex-direction:column;justify-content:center;padding:var(--pt,0) 6vw var(--pb,0);}
+.end h2{font-size:calc(clamp(34px,6vw,72px)*var(--k,1));line-height:1;margin:0 0 calc(16px*var(--k,1))}
+.end p{font-size:calc(17px*var(--k,1));color:#d8dcea;max-width:30em;margin:0 0 calc(12px*var(--k,1))}.end.tight .xtra{display:none}
+.cta{display:flex;flex-wrap:wrap;gap:10px 12px;align-items:center;margin-top:calc(18px*var(--k,1))}.end .pri{border:0;background:var(--acc);color:#120c04;font-weight:600;font-size:17px;border-radius:99px;padding:14px 26px;min-height:50px;box-shadow:0 0 40px rgba(255,190,90,.35)}.end .pri:hover{filter:brightness(1.07)}.end .sec{color:var(--ink);background:none;border:1px solid rgba(255,255,255,.3);border-radius:99px;padding:13px 20px;text-decoration:none;font-size:15px}.end .sec:hover{border-color:var(--ink)}.sharemsg{min-height:22px;margin-top:10px;font-size:14px;color:var(--acc)}.end .back{margin-top:18px;align-self:flex-start;border:0;background:none;color:var(--dim);font-size:14px;padding:8px 0;min-height:44px}.end .back:hover{color:var(--ink)}
+@media(max-height:600px){.end .pri{min-height:44px!important;padding:9px 16px!important;font-size:15px!important}.end .sec{padding:9px 14px!important;font-size:14px;min-height:44px}.end .cta{gap:8px}.sharemsg{min-height:0!important;margin-top:4px!important}}
+@media(max-height:480px){#hl{top:8px!important}#hr{top:6px!important;left:auto!important;right:14px!important;text-align:right!important;visibility:visible!important}#odo{font-size:24px}#odo2{font-size:12px}#hb{bottom:6px;gap:6px 10px}.pills,.auto{padding:2px}
+.hero h1,.end h2{font-size:calc(38px*var(--k,1));margin-bottom:calc(10px*var(--k,1))}.hero>*{max-width:500px}.hero .go,.hero .credit{margin-top:calc(10px*var(--k,1))}.end h2 br{display:none}.end p{max-width:44em}
+.gate .x{font-size:calc(54px*var(--k,1))}.gate h2{font-size:calc(30px*var(--k,1));margin:4px 0 8px}.gate>*{max-width:min(620px,90vw)!important}.gate .k{display:none}.sharemsg{margin-top:4px}.cta{margin-top:8px}}
+</style>
+
+<style>
+.pills .pb{display:block;font-size:11.5px;line-height:1.2;opacity:.8}.pn{display:none;font-style:normal}
+#mbar{display:none}#menu{display:contents}
+@media(max-width:1040px),(max-height:480px){
+#hb{display:block;padding:0 14px;bottom:calc(12px + env(safe-area-inset-bottom))!important}
+#mbar{display:flex;align-items:center;gap:12px;width:100%;max-width:460px;margin:0 auto;min-height:52px;padding:0 22px;text-align:left;font-size:16px;border-radius:99px;border:1px solid color-mix(in srgb,var(--tint,#9fd3ff) 28%,transparent);background:color-mix(in srgb,var(--cb,#030a18) 78%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);transition:border-color 1.6s}
+#mname{flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#mmode{color:var(--acc);font-size:14px;white-space:nowrap}#mbar svg{flex:none;color:var(--dim)}
+#menu{display:none;position:absolute;left:14px;right:14px;bottom:calc(100% + 8px);max-width:460px;margin:0 auto;padding:8px;border-radius:30px;border:1px solid color-mix(in srgb,var(--tint,#9fd3ff) 28%,transparent);background:color-mix(in srgb,var(--cb,#030a18) 94%,#8fa8d8);box-shadow:0 12px 40px rgba(0,0,0,.5);max-height:calc(100vh - 90px);overflow-y:auto}
+#menu.open{display:block}#menu .pb,.bab span{display:none!important}.pn{display:inline}
+#menu .pills{display:grid;grid-template-columns:minmax(0,1fr);gap:0}#menu .auto{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;margin-top:8px;padding-top:8px;border-top:1px solid var(--line)}
+#menu .pills,#menu .auto{background:none;backdrop-filter:none;-webkit-backdrop-filter:none;border-width:0;border-radius:0}#menu .pills{padding:0}#menu .auto{padding:8px 0 0;border-top:1px solid var(--line)}
+#menu button{min-height:44px;padding:0 14px;border-radius:99px;font-size:16px;color:var(--ink)}#menu .pills button{text-align:left}#menu .auto button{font-size:15px;line-height:1.15;white-space:normal;padding:0 4px;background:rgba(255,255,255,.06)}#menu .auto button.on{background:var(--acc);color:#0b0b10}}
+@media(max-height:480px){#hb{bottom:8px!important}#mbar{min-height:44px;max-width:380px}#menu{max-width:520px}#menu .pills{grid-template-columns:repeat(2,minmax(0,1fr))}#menu button{min-height:40px}}
+</style>
+
+<script>
+{
+const AU=1.495978707e8, LY=9.4607e12, C=299792.458, MY=1e6*LY;
+const fmtN=(n,d=0)=>n.toLocaleString('id-ID',{maximumFractionDigits:d,minimumFractionDigits:d});
+function fmtD(km){
+  if(km<1e6) return fmtN(Math.round(km))+' km';
+  if(km<999.95e6) return fmtN(km/1e6,1)+' juta km';
+  if(km<3.5e11){const a=km/1e9;return fmtN(a,a<10?2:1)+' miliar km'}
+  const ly=km/LY;
+  if(ly<1e6) return fmtN(ly,ly<10?2:ly<100?1:0)+' tahun cahaya';
+  if(ly<1e9) return fmtN(ly/1e6,ly<1e7?2:1)+' juta tahun cahaya';
+  return fmtN(ly/1e9,1)+' miliar tahun cahaya';
+}
+function fmtT(s){
+  if(s<1) return fmtN(s*1000,1)+' ms';
+  if(s<60) return fmtN(s,s<10?2:1)+' detik';
+  if(s<3600) return fmtN(s/60,1)+' menit';
+  if(s<86400) return fmtN(s/3600,1)+' jam';
+  const y=s/31557600;
+  if(y<1) return fmtN(s/86400,1)+' hari';
+  if(y<1e6) return fmtN(y,y<10?2:0)+' tahun';
+  if(y<1e9) return fmtN(y/1e6,1)+' juta tahun';
+  return fmtN(y/1e9,2)+' miliar tahun';
+}
+/* how long ago the light arriving from here set out. Beyond the Milky Way space expands on the way, so distance (billions of light-years, today) is looked up in a table */
+const LOOK=[0.0,0.967,1.871,2.717,3.512,4.259,4.961,5.622,6.244,6.829,7.379,7.897,8.385,8.842,9.272,9.675,10.052,10.404,10.734,11.04,11.325,11.59,11.834,12.06,12.268,12.458,12.631,12.789,12.932,13.061,13.176,13.278,13.368,13.447,13.516,13.575,13.625,13.666,13.7,13.728,13.749,13.765,13.776,13.784,13.789,13.791,13.792];
+function lookback(c,km){
+  if(c.noLight){const g=Math.min(46,km/LY/1e9),i=Math.min(45,Math.floor(g));return (LOOK[i]+(LOOK[i+1]-LOOK[i])*(g-i))*1e9*31557600}
+  return Math.abs(km-(c.i===1||c.i===2?AU:0))/C;
+}
+function when(s){
+  const y=s/31557600;
+  if(y<1)return s<.0005?'sekarang':fmtT(s)+' lalu';
+  if(y<10000){const d=new Date(),n=Math.floor(d.getFullYear()+d.getMonth()/12-y);return 'tahun '+(n>=1000?n:n>0?n+' M':(1-n)+' SM')}
+  if(y<1e6)return fmtN(Math.round(y/100)*100)+' tahun lalu';
+  return y<1e9?fmtN(y/1e6,1)+' juta tahun lalu':fmtN(y/1e9,1)+' miliar tahun lalu';
+}
+const grad=(a,b)=>`radial-gradient(circle at 34% 34%,${a},${b} 72%)`;
+
+/* gambar wahana (ilustrasi, tidak berskala) */
+const wing=(x,y,n,w,h)=>Array.from({length:n},(_,i)=>`<rect x="${x+i*(w+1.5)}" y="${y}" width="${w}" height="${h}" fill="url(#pv)" stroke="#8fb4e8" stroke-width=".7"/><path d="M${x+i*(w+1.5)+w/2} ${y}v${h}M${x+i*(w+1.5)} ${y+h/3}h${w}M${x+i*(w+1.5)} ${y+h*2/3}h${w}" stroke="#7ea3da" stroke-width=".5" opacity=".7"/>`).join('');
+const PDEF='<defs><linearGradient id="pv" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3f6fc0"/><stop offset="1" stop-color="#152c62"/></linearGradient><linearGradient id="pm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbfcff"/><stop offset=".45" stop-color="#c3cad8"/><stop offset="1" stop-color="#5b6478"/></linearGradient><linearGradient id="ph" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fbfcff"/><stop offset=".45" stop-color="#c3cad8"/><stop offset="1" stop-color="#5b6478"/></linearGradient><linearGradient id="pg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe39a"/><stop offset=".5" stop-color="#d9a13a"/><stop offset="1" stop-color="#7d5516"/></linearGradient><linearGradient id="pk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8b93a5"/><stop offset="1" stop-color="#2d3342"/></linearGradient></defs>';
+const PICS={
+pioneer:['0 0 110 72','<path d="M50 30L84 9M50 42L84 63M56 36h50" stroke="#c3cad8" stroke-width="1.500"/><g transform="translate(88 8) rotate(-32)"><rect x="-8" y="-4" width="16" height="8" rx="1" fill="url(#pk)" stroke="#aab2c4" stroke-width=".6"/><path d="M-4 -4v8M0 -4v8M4 -4v8" stroke="#aab2c4" stroke-width=".7"/></g><g transform="translate(88 64) rotate(32)"><rect x="-8" y="-4" width="16" height="8" rx="1" fill="url(#pk)" stroke="#aab2c4" stroke-width=".6"/><path d="M-4 -4v8M0 -4v8M4 -4v8" stroke="#aab2c4" stroke-width=".7"/></g><circle cx="106" cy="36" r="2.400" fill="#e6ebf5"/><path d="M38 25l14-3 8 6v16l-8 6-14-3z" fill="url(#pg)"/><path d="M52 22v28" stroke="#8a601c" stroke-width=".8"/><path d="M20 14L7 36L20 58" fill="none" stroke="#c3cad8" stroke-width="1"/><circle cx="7" cy="36" r="2.4" fill="#e6ebf5"/><path d="M20 6Q30 36 20 66Q41 36 20 6z" fill="url(#pm)" stroke="#fff" stroke-width=".6"/><path d="M20 6Q30 36 20 66" fill="none" stroke="#8790a3" stroke-width=".8"/>'],
+voyager:['0 0 110 72','<path d="M50 32L104 6M50 40L78 64M52 36h24" stroke="#c3cad8" stroke-width="1.500"/><path d="M58 28l4 5 4-8 4 5 4-9 4 5 4-9 4 5 4-9" fill="none" stroke="#c3cad8" stroke-width=".7"/><circle cx="104" cy="6" r="2.400" fill="#e6ebf5"/><path d="M45 48L30 71M47 48L46 71" stroke="#e6ebf5" stroke-width=".9"/><g transform="translate(76 62) rotate(41)"><rect x="-8" y="-4" width="16" height="8" rx="1" fill="url(#pk)" stroke="#aab2c4" stroke-width=".6"/><path d="M-4 -4v8M0 -4v8M4 -4v8" stroke="#aab2c4" stroke-width=".7"/></g><rect x="74" y="29" width="14" height="9" rx="1" fill="url(#pk)" stroke="#aab2c4" stroke-width=".6"/><circle cx="89" cy="33.500" r="3" fill="#1b2438" stroke="#aab2c4" stroke-width=".8"/><path d="M38 23h14v26H38z" fill="url(#pk)" stroke="#aab2c4" stroke-width=".6"/><path d="M43 23v26M48 23v26" stroke="#aab2c4" stroke-width=".6"/><circle cx="45.500" cy="36" r="4.500" fill="url(#pg)" stroke="#8a601c" stroke-width=".6"/><path d="M20 14L7 36L20 58" fill="none" stroke="#c3cad8" stroke-width="1"/><circle cx="7" cy="36" r="2.4" fill="#e6ebf5"/><path d="M20 4Q30 36 20 68Q41 36 20 4z" fill="url(#pm)" stroke="#fff" stroke-width=".6"/><path d="M20 4Q30 36 20 68" fill="none" stroke="#8790a3" stroke-width=".8"/>'],
+gps:['0 0 120 50',wing(2,14,2,18,20)+wing(79.5,14,2,18,20)+'<path d="M41 24h38" stroke="#c3cad8" stroke-width="2"/><rect x="48" y="11" width="24" height="24" rx="1.5" fill="url(#pg)"/><path d="M48 19h24M56 11v24" stroke="#8a601c" stroke-width=".7"/><rect x="50" y="35" width="20" height="3" fill="url(#pm)"/><path d="M53 38v6M57.700 38v8M62.300 38v8M67 38v6" stroke="#e6ebf5" stroke-width="2" stroke-linecap="round"/>'],
+geo:['0 0 140 56',wing(1,17,3,14,18)+wing(93,17,3,14,18)+'<path d="M47 26h46" stroke="#c3cad8" stroke-width="2"/><rect x="58" y="12" width="24" height="28" rx="1.5" fill="url(#pm)"/><rect x="62" y="16" width="16" height="9" fill="url(#pg)"/><path d="M58 38l-7 5M82 38l7 5" stroke="#c3cad8" stroke-width="1.500"/><ellipse cx="49" cy="45" rx="10" ry="4.500" transform="rotate(24 49 45)" fill="url(#pm)" stroke="#fff" stroke-width=".6"/><ellipse cx="91" cy="45" rx="10" ry="4.500" transform="rotate(-24 91 45)" fill="url(#pm)" stroke="#fff" stroke-width=".6"/><path d="M70 40v9" stroke="#e6ebf5" stroke-width="2" stroke-linecap="round"/>'],
+apollo:['0 0 130 52','<path d="M4 13q10 3 15 9v8q-5 6-15 9z" fill="url(#pk)"/><rect x="19" y="11" width="42" height="30" fill="url(#pm)"/><path d="M27 11v30M53 11v30" stroke="#7d869a" stroke-width=".8"/><rect x="33" y="22" width="14" height="8" fill="#8790a3"/><path d="M38 7h6M38 45h6M41 7v4M41 41v4" stroke="#dfe5f0" stroke-width="2"/><path d="M24 41l-4 7" stroke="#c3cad8"/><circle cx="19" cy="48" r="2.600" fill="#e6ebf5"/><path d="M61 11l21 10v10l-21 10z" fill="url(#pm)"/><path d="M68 19l6 2.500v4l-6-1z" fill="#1b2438"/><rect x="82" y="22" width="4" height="8" fill="#8790a3"/><path d="M86 17l5-4h9v26h-9l-5-4z" fill="url(#pk)"/><path d="M89 20l5-2v6l-5 1z" fill="#101728"/><path d="M100 11h11l3 4v22l-3 4h-11z" fill="url(#pg)"/><path d="M106 11v30" stroke="#8a601c" stroke-width=".7"/><path d="M108 11l14-7M108 41l14 7M114 18l8-14M114 34l8 14M122 1v6M122 45v6" stroke="#e3b85a" stroke-width="1.500" fill="none"/><path d="M114 22l6-3v14l-6-3z" fill="url(#pk)"/>'],
+orion:['0 0 130 84',[[-32,1],[32,1],[-148,1],[148,1]].map(([a])=>`<g transform="translate(46 42) rotate(${a})"><path d="M8 0h12" stroke="#c3cad8" stroke-width="1.500"/>${wing(18,-6,3,11,12)}</g>`).join('')+'<path d="M12 31q9 3 13 7v8q-4 4-13 7z" fill="url(#pk)"/><rect x="25" y="27" width="38" height="30" fill="url(#pm)"/><path d="M34 27v30M56 27v30" stroke="#7d869a" stroke-width=".8"/><rect x="63" y="25" width="5" height="34" fill="#e9edf6"/><path d="M68 25l26 11v12l-26 11z" fill="url(#pk)"/><path d="M68 25l26 11v3l-26-7z" fill="#dfe5f0" opacity=".55"/><path d="M76 36l6 2v4l-6-1z" fill="#0d1424"/><rect x="94" y="38" width="4" height="8" fill="#c3cad8"/>'],
+parker:['0 0 110 72','<path d="M10 8q-7 28 0 56h7V8z" fill="#fff6e2"/><path d="M17 8h4v56h-4z" fill="#39404f"/><path d="M21 16l20 10M21 56l20-10M21 36h20M21 16l20 20M21 56l20-20" stroke="#c3cad8" stroke-width="1.300"/><path d="M41 24l6-4h26l6 4v24l-6 4H47l-6-4z" fill="url(#pg)"/><path d="M50 20v32M70 20v32" stroke="#8a601c" stroke-width=".8"/><rect x="54" y="29" width="12" height="14" fill="url(#pk)"/><g transform="rotate(-62 58 20)">'+wing(60,15,2,11,10)+'</g><g transform="rotate(62 58 52)">'+wing(60,47,2,11,10)+'</g><path d="M79 36h26" stroke="#e6ebf5" stroke-width="1.500"/><circle cx="96" cy="36" r="2" fill="#e6ebf5"/><path d="M22 12l12-10M22 60l12 10" stroke="#e6ebf5"/>']};
+/* stasiun dan satelit di orbit rendah Bumi: [x dari garis kartu, posisi, lebar, nama, viewBox, isi] */
+const amb=(x,y,w,h)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="url(#pg)" stroke="#ffdf9a" stroke-width=".6"/><path d="M${x+w/2} ${y}v${h}${[1,2,3,4,5].map(i=>`M${x} ${y+h*i/6}h${w}`).join('')}" stroke="#6d4a12" stroke-width=".6"/>`;
+const ORB=[
+[335,'up',158,'Stasiun Luar Angkasa Internasional','0 0 170 96',[6,24,132,150].map(x=>amb(x,4,14,36)+amb(x,54,14,36)).join('')+'<rect x="8" y="44.500" width="154" height="5" fill="url(#pm)"/><path d="M12 44.500l5 5 5-5 5 5 5-5 5 5 5-5 5 5 5-5M112 49.500l5-5 5 5 5-5 5 5 5-5 5 5 5-5" fill="none" stroke="#6b7488" stroke-width=".7"/><path d="M48 52h9v26h-9zM113 52h9v26h-9z" fill="#eef2fa" stroke="#9aa3b6" stroke-width=".5"/><path d="M48 58h9M48 65h9M48 72h9M113 58h9M113 65h9M113 72h9" stroke="#9aa3b6" stroke-width=".5"/><rect x="79" y="12" width="12" height="74" rx="3" fill="url(#ph)"/><path d="M79 26h12M79 40h12M79 56h12M79 70h12" stroke="#6b7488" stroke-width=".8"/><rect x="62" y="28" width="46" height="10" rx="3" fill="url(#pm)"/><path d="M74 28v10M96 28v10" stroke="#6b7488" stroke-width=".8"/><path d="M81 86h8l-2 6h-4z" fill="url(#pk)"/>'],
+[525,'up',132,'Tiangong','0 0 140 96',wing(2,2,3,8,17)+wing(45,2,3,8,17)+wing(2,77,3,8,17)+wing(45,77,3,8,17)+'<path d="M30 10.500h15M30 85.500h15" stroke="#c3cad8" stroke-width="2"/><rect x="32" y="8" width="12" height="34" rx="2.500" fill="url(#ph)"/><rect x="32" y="54" width="12" height="34" rx="2.500" fill="url(#ph)"/><path d="M32 22h12M32 74h12" stroke="#6b7488" stroke-width=".8"/>'+[14,58].map(y=>`<rect x="72" y="${y}" width="10" height="24" fill="url(#pv)" stroke="#8fb4e8" stroke-width=".7"/><path d="M77 ${y}v24M72 ${y+8}h10M72 ${y+16}h10" stroke="#7ea3da" stroke-width=".5"/>`).join('')+'<rect x="44" y="41" width="30" height="14" rx="2" fill="url(#pm)"/><rect x="73" y="43" width="26" height="10" rx="2" fill="url(#pm)"/><path d="M58 41v14M86 43v10" stroke="#6b7488" stroke-width=".8"/><circle cx="38" cy="48" r="8" fill="url(#pm)" stroke="#6b7488" stroke-width=".6"/><circle cx="38" cy="48" r="3" fill="#39404f"/><rect x="100" y="42" width="22" height="12" rx="2" fill="url(#pk)"/><path d="M106 42V30M106 54v12" stroke="#8fb4e8" stroke-width="5"/>'],
+[14,'dn',124,'Hubble','0 0 130 84','<g transform="rotate(-18 65 42)">'+wing(48,0,2,13,24)+wing(48,60,2,13,24)+'<path d="M62 24v36" stroke="#c3cad8" stroke-width="2"/><rect x="14" y="27" width="34" height="30" rx="3" fill="url(#pm)"/><rect x="47" y="30" width="56" height="24" fill="url(#pm)"/><path d="M24 27v30M36 27v30M47 30v24M68 30v24M86 30v24" stroke="#6b7488" stroke-width=".8"/><ellipse cx="103" cy="42" rx="4" ry="12" fill="#0d1424" stroke="#e6ebf5" stroke-width="1"/><path d="M103 30l13-15 5 4-14 13z" fill="url(#pm)" stroke="#6b7488" stroke-width=".5"/></g>'],
+[176,'dn',128,'Starlink','0 0 140 84','<g transform="rotate(-14 70 42)">'+wing(44,27,7,11,26)+'<path d="M34 40h10" stroke="#c3cad8" stroke-width="2.500"/><path d="M6 24h28v32H6z" fill="url(#pm)"/><path d="M6 56h28l4 4H10z" fill="#39404f"/><rect x="9" y="28" width="10" height="11" fill="#39404f"/><rect x="21" y="28" width="10" height="11" fill="#39404f"/><rect x="9" y="42" width="10" height="11" fill="#39404f"/><rect x="21" y="42" width="10" height="11" fill="#39404f"/></g>']];
+const orb1=([x,p,w,n,v,g])=>`<div class="orb ${p}" style="--dx:${x}px;--w:${w}px"><svg viewBox="${v}" aria-hidden="true">${PDEF}${g}</svg><i>${n}</i></div>`;
+const orbHTML=x0=>`<div class="orbs up" style="--ox:${x0}px">${ORB.slice(0,2).map(orb1).join('')}</div><div class="orbs dn" style="--ox:${x0}px">${ORB.slice(2).map(orb1).join('')}</div>`;
+const picHTML=k=>`<svg class="pt pic" viewBox="${PICS[k][0]}" aria-hidden="true">${PDEF}${PICS[k][1]}</svg>`;
+
+/* ---------- the universe ---------- */
+const CH=[
+{name:'Meninggalkan Bumi',scale:10,grpT:'Orbit rendah Bumi',unit:'1 piksel = 10 km',from:'dari permukaan Bumi',bg:'#030a18',tint:'#6fb6ff',
+ objs:[
+  {d:-6371,t:'earth',s:12742},
+  {d:100,t:'sat',g:1,n:'Garis Kármán',note:'Batas awal antariksa.'},
+  {d:390,t:'sat',g:1,n:'Tiangong',note:'Stasiun luar angkasa Tiongkok.'},
+  {d:415,t:'sat',g:1,n:'Stasiun Luar Angkasa Internasional',note:'Dihuni tanpa henti sejak 2000.'},
+  {d:520,t:'sat',g:1,n:'Hubble',note:'Mengorbit sejak 1990.'},
+  {d:550,t:'sat',g:1,n:'Starlink',note:'Ribuan satelit.'},
+  {d:20200,t:'sat',pic:'gps',n:'Satelit GPS',note:'Satelit penunjuk lokasi. Dipakai HP, mobil, kapal, dan pesawat untuk mengetahui posisinya di Bumi.'},
+  {d:35786,t:'sat',pic:'geo',n:'Orbit geostasioner',note:'Satelit di orbit ini bergerak seirama dengan putaran Bumi, sehingga terlihat diam di langit. Contohnya SATRIA-1, satelit internet milik Indonesia, dan Himawari, satelit cuaca milik Jepang.'},
+  {d:378029,t:'body',k:'moon',s:3474,pk:1,n:'Bulan',dist:'384.400 km (pusat ke pusat)',note:'Jarak rata-rata. Cahayanya butuh 1,3 detik untuk sampai ke matamu.'},
+  {d:400171,t:'craft',pic:'apollo',n:'Apollo 13',dist:'400.171 km',note:'Rekor jarak terjauh manusia dari 1970 sampai April 2026.'},
+  {d:406771,t:'craft',pic:'orion',n:'Artemis II',dist:'406.771 km',note:'Titik terjauh dari Bumi yang pernah dicapai manusia, pada 6 April 2026.'},
+ ],
+ notes:[
+  {d:7000,x:'Hampir semua satelit dan pesawat antariksa buatan manusia terbang di orbit rendah Bumi. Sampai sekarang, baru 28 orang yang pernah pergi lebih jauh dari orbit rendah Bumi.',bt:1},
+  {d:12000,x:'Kamu baru saja menempuh jarak selebar Bumi.'},
+  {d:60000,x:'Bulan masih sekitar 32.000 piksel lagi. Di antaranya hanya ada cahaya Matahari.'},
+  {d:100000,x:'Cahaya sampai di sini dalam sepertiga detik.'},
+  {d:150000,x:'Awak Apollo butuh sekitar tiga hari untuk menyeberangi celah ini.'},
+  {d:210000,x:'Kira-kira setengah jalan. Masih kosong.'},
+  {d:260000,x:'<span class="dsk">Capek ngescroll?</span><span class="tch">Capek ngegeser layar?</span> Autopilot ada di bagian bawah layar.'},
+  {d:260000,bt:1,cls:'mod',x:'<div><b>Jelajah</b>Berjalan otomatis dan melambat di setiap tulisan supaya sempat dibaca.</div><div><b>Warp</b>Melesat melewati semuanya. Sekitar 11 detik dari Bumi sampai batas alam semesta yang bisa diamati manusia.</div><div><b>Kecepatan cahaya</b>Bergerak secepat cahaya sesungguhnya, sekitar 300.000 km per detik. Di bagian 1 terasa kencang, tetapi mulai bagian 2 terasa sangat lambat karena jaraknya terlalu jauh.</div>'},
+  {d:320000,x:'Kalau semua planet lain di Tata Surya dijajarkan, deretannya nyaris pas mengisi jarak Bumi ke Bulan.'},
+  {d:392000,x:'Di balik sisi jauh Bulan. Baru dua awak yang pernah sejauh ini.'},
+ ]},
+{name:'Planet-planet',scale:1e5,unit:'1 piksel = 100.000 km',from:'dari Matahari',bg:'#0f0905',tint:'#ffb238',
+ gate:{x:'×10.000',h:'Perkecil tampilan',p:['Setiap piksel kini mewakili 100.000 km. Lebar Bumi tinggal sepersepuluh piksel, dan seluruh bagian pertama, dari Bumi sampai Bulan, muat dalam 4 piksel.','Kita mulai lagi dari pusat Matahari.']},
+ objs:[
+  {d:0,t:'body',s:1392700,c:['#fff6d8','#ffb238'],glow:'0 0 60px 24px rgba(255,170,60,.45),0 0 200px 80px rgba(255,120,40,.15)',pk:11,n:'Matahari',dist:'lebarnya 14 piksel',note:'Menyimpan 99,8% dari seluruh massa Tata Surya.'},
+  {d:6.9e6,t:'craft',pic:'parker',n:'Parker Solar Probe',note:'Melintas dekat Matahari dengan laju sekitar 690.000 km/jam. Inilah benda tercepat yang pernah dibuat manusia.'},
+  {d:57.9e6,t:'body',s:4879,c:['#c9c2b8','#6e665c'],pk:2,n:'Merkurius'},
+  {d:108.2e6,t:'body',s:12104,c:['#f3e3b8','#b8925a'],pk:3,n:'Venus',note:'Planet terpanas, meski Merkurius lebih dekat ke Matahari.'},
+  {d:149.6e6,t:'body',s:12742,c:['#8fd0ff','#1f5fb0'],pk:0,n:'Bumi',dist:'149,6 juta km',note:'Kamu di sini. Cahaya Matahari butuh 8 menit 20 detik untuk tiba.'},
+  {d:227.9e6,t:'body',s:6779,c:['#ff9a6a','#a3401f'],pk:4,n:'Mars',note:'Dua robot NASA, Curiosity dan Perseverance, sedang menjelajah di permukaannya.'},
+  {d:413.7e6,t:'body',s:940,c:['#bbb','#666'],pk:10,n:'Ceres',note:'Benda terbesar di sabuk asteroid. Satelit NASA bernama Dawn masih mengorbit di sini, tetapi sudah mati sejak 2018 karena kehabisan bahan bakar.'},
+  {d:778.5e6,t:'body',s:139820,c:['#f2d7b0','#a8754b'],pk:5,n:'Jupiter',note:'Satelit NASA bernama Juno tiba di sini pada 2016 untuk meneliti planet terbesar di Tata Surya ini.'},
+  {d:1433.5e6,t:'body',s:116460,c:['#f5e4b8','#b89a5e'],ring:1,pk:6,n:'Saturnus',note:'Satelit bernama Cassini meneliti planet ini selama 13 tahun. Pada 2017, Cassini sengaja dijatuhkan ke Saturnus supaya tidak mencemari bulan-bulannya.'},
+  {d:2872.5e6,t:'body',s:50724,c:['#cdf4f5','#5fb3c0'],pk:7,n:'Uranus',note:'Baru sekali dikunjungi, yaitu saat pesawat tanpa awak NASA bernama Voyager 2 melintas pada 1986.'},
+  {d:4495.1e6,t:'body',s:49244,c:['#8fb5ff','#2e4fb8'],pk:8,n:'Neptunus',note:'Juga baru sekali dikunjungi, oleh Voyager 2 pada 1989. Cahaya Matahari butuh 4 jam untuk sampai di sini.'},
+ ],
+ zones:[{a:2.2*AU,b:3.2*AU,k:'belt',n:'Sabuk asteroid'}],
+ notes:[
+  {d:30e6,x:'Di sini sudah lebih panas daripada oven mana pun, padahal planet pertama belum kita capai.'},
+  {d:390e6,x:'Tidak seperti di film, kamu bisa terbang menembus sabuk asteroid tanpa melihat satu asteroid pun.',bt:1,hp:2.2*AU},
+  {d:550e6,x:'Mulai dari sini, jarak antarplanet menjadi sangat jauh.'},
+  {d:1100e6,x:'Jarak Saturnus ke Jupiter hampir sama dengan jarak Jupiter ke Matahari.'},
+  {d:2100e6,x:'Uranus dua kali lebih jauh daripada Saturnus.'},
+  {d:3700e6,x:'Pesan radio dari Bumi butuh sekitar 4 jam untuk sampai di sini.'},
+ ]},
+{name:'Meninggalkan Matahari',scale:1e7,unit:'1 piksel = 10 juta km',from:'dari Matahari',bg:'#04070f',tint:'#a9c8ff',
+ gate:{x:'×100',h:'Perkecil lagi',p:['Setiap piksel kini mewakili 10 juta kilometer. Semua planet di bagian sebelumnya muat dalam 450 piksel pertama.','Di sinilah semua wahana antariksa kita berada. Setelah itu, tidak ada apa-apa lagi.']},
+ objs:[
+  {d:149.6e6,t:'body',s:3e6,c:['#8fd0ff','#1f5fb0'],pk:0,n:'Bumi',dist:'piksel ke-15'},
+  {d:4495.1e6,t:'body',s:3e6,c:['#8fb5ff','#2e4fb8'],pk:8,n:'Neptunus'},
+  {d:5906e6,t:'body',s:2e6,c:['#e9d6c0','#8a6c52'],pk:9,n:'Pluto',note:'Planet katai. Pesawat tanpa awak NASA bernama New Horizons melintas di sini pada 2015.'},
+  {d:44.6*AU,t:'sat',n:'Arrokoth',note:'Batuan es kecil berbentuk mirip manusia salju. Ini objek terjauh yang pernah dikunjungi, saat New Horizons melintas pada 1 Januari 2019.'},
+  {d:66*AU,t:'craft',n:'New Horizons',dist:'~9,9 miliar km',note:'Pesawat yang pernah mengunjungi Pluto. Setelah sebagian besar sistemnya dimatikan 321 hari untuk menghemat tenaga, pesawat ini aktif lagi pada Juni 2026.'},
+  {d:94*AU,t:'line',n:'Kejut terminasi',note:'Semburan partikel dari Matahari tiba-tiba melambat di sini. Istilah Inggrisnya adalah termination shock.'},
+  {d:117*AU,t:'craft',pic:'pioneer',n:'Pioneer 11',dist:'~17,5 miliar km (perkiraan)',note:'Hilang kontak dengan Bumi sejak 1995.'},
+  {d:121*AU,t:'line',n:'Heliopause',note:'Batas terluar angin Matahari. Voyager 1 melewatinya pada 2012 dan masuk ke ruang antarbintang.'},
+  {d:140*AU,t:'craft',pic:'pioneer',n:'Pioneer 10',dist:'~20,9 miliar km (perkiraan)',note:'Hilang kontak dengan Bumi sejak 2003. Sekarang meluncur ke arah bintang Aldebaran.'},
+  {d:21.6e9,t:'craft',pic:'voyager',n:'Voyager 2',dist:'~21,6 miliar km',note:'Akan berjarak satu hari cahaya dari Bumi pada 2035.'},
+  {d:25.9e9,t:'craft',pic:'voyager',n:'Voyager 1',dist:'25,9 miliar km · satu hari cahaya',note:'Pada 18 November 2026, Voyager 1 menjadi benda buatan manusia pertama yang berjarak satu hari cahaya penuh. Diluncurkan pada 1977.'},
+  {d:937*AU,t:'body',s:1.5e6,c:['#e8a08a','#7a3626'],pk:12,n:'Sedna (di titik terjauhnya)',note:'Planet katai yang butuh lebih dari 11.000 tahun untuk sekali mengorbit.'},
+ ],
+ zones:[{a:30*AU,b:50*AU,k:'belt',icy:1,n:'Sabuk Kuiper'},{a:2000*AU,b:2070*AU,k:'haze',n:'Awan Oort dimulai →'}],
+ notes:[
+  {d:35e9,x:'Semua yang pernah dibuat manusia kini ada di belakangmu.'},
+  {d:55e9,x:'Voyager 1 butuh empat puluh sembilan tahun untuk mencapai titik yang kamu lewati beberapa detik lalu.',bt:1},
+  {d:90e9,x:'Pada skala ini, cahaya merayap 0,03 piksel per detik.'},
+  {d:190e9,x:'Dari sini Matahari masih menjadi benda paling terang di langit, tetapi wujudnya kini hanya seperti bintang.'},
+  {d:250e9,x:'Voyager 1 diperkirakan mencapai Awan Oort sekitar 300 tahun lagi.',bt:1},
+  {d:2035*AU,x:'Awan Oort adalah kumpulan benda es yang diperkirakan menyelimuti Tata Surya.',bt:1,hp:2000*AU,st:'bottom:max(20%,var(--bb,0px))'},
+ ]},
+{name:'Bintang terdekat',scale:0.01*LY,unit:'1 piksel = 0,01 tahun cahaya',from:'dari Matahari',bg:'#05060c',tint:'#e8ecff',
+ gate:{x:'×9.461',h:'Tahun cahaya',p:['Setiap piksel kini mewakili seperseratus tahun cahaya (95 miliar km). Setelah terbang lima puluh tahun, Voyager 1 baru seperempat piksel dari Matahari.','Di sini, jarak diukur dari lamanya cahaya menempuhnya.']},
+ objs:[
+  {d:25.9e9,t:'craft',n:'Voyager 1',dist:'seperempat piksel',note:'Semua wahana, semua satelit, dan semua manusia ada di dalam satu piksel ini.'},
+  {d:4.24*LY,t:'star',r:7,c:'#ff8a5c',n:'Proxima Centauri',note:'Bintang terdekat setelah Matahari. Punya setidaknya satu planet seukuran Bumi di zona laik huninya.'},
+  {d:4.37*LY,t:'star',r:10,c:'#fff3d6',n:'Alpha Centauri A & B',note:'Sepasang bintang mirip Matahari. Terlihat dari belahan Bumi selatan.'},
+  {d:5.96*LY,t:'star',r:6,c:'#ff7b55',n:'Bintang Barnard'},
+  {d:8.6*LY,t:'star',r:12,c:'#cfe3ff',n:'Sirius',note:'Bintang paling terang di langit malam kita.'},
+  {d:10.3*LY,t:'star',r:6,c:'#ff8a5c',n:'Ross 248',note:'Sekitar 40.000 tahun lagi, Voyager 2 akan lewat di dekat bintang ini, pada jarak 1,7 tahun cahaya.'},
+  {d:11.9*LY,t:'star',r:8,c:'#ffe8b0',n:'Tau Ceti'},
+  {d:17.1*LY,t:'star',r:6,c:'#ff9a6a',n:'Gliese 445',note:'Sekitar 40.000 tahun lagi, Voyager 1 akan lewat di dekat bintang ini, pada jarak 1,6 tahun cahaya.'},
+  {d:25*LY,t:'star',r:11,c:'#dbe9ff',n:'Vega'},
+  {d:36.7*LY,t:'star',r:11,c:'#ffb36b',n:'Arcturus'},
+  {d:40.7*LY,t:'star',r:6,c:'#ff6a4a',n:'TRAPPIST-1',note:'Tujuh planet seukuran Bumi mengitari satu bintang kecil.'},
+  {d:52*LY,t:'craft',n:'Pesan Arecibo',dist:'52 tahun cahaya',note:'Pesan radio untuk makhluk cerdas di luar Bumi, dikirim pada 1974. Sekarang pesannya baru sampai di sini.'},
+  {d:65*LY,t:'star',r:12,c:'#ff9256',n:'Aldebaran',note:'Arah yang dituju Pioneer 10. Perkiraan tiba sekitar 2 juta tahun lagi.'},
+  {d:100*LY,t:'line',n:'Gelembung radio kita',note:'Siaran radio paling awal baru sampai sekitar sini. Apa pun yang lebih jauh belum pernah mendengar tentang kita.'},
+  {d:444*LY,t:'gal',w:60,h:34,c:'rgba(170,200,255,.75)',n:'Pleiades',note:'Gugus muda berisi bintang biru yang panas. Dijuluki Tujuh Bersaudari.'},
+  {d:550*LY,t:'star',r:18,c:'#ff6b3d',n:'Betelgeuse',dist:'~550 tahun cahaya',note:'Bintang merah yang sangat besar, sekitar 700 kali lebar Matahari. Suatu saat bintang ini akan meledak, mungkin besok, mungkin 100.000 tahun lagi.'},
+ ],
+ zones:[{a:0.0316*LY,b:1.5*LY,k:'haze',n:'Awan Oort'}],
+ notes:[
+  {d:30*LY,x:'Cahaya dari sini berangkat pada pertengahan 1990-an, saat kebanyakan orang belum pernah memakai internet.'},
+  {d:150*LY,x:'Setiap piksel yang kamu lewati setara 95 miliar km, dan sebagian besarnya kosong.'},
+  {d:250*LY,x:'Sebagian besar bintang yang terlihat dengan mata telanjang ada di rentang ini.',bt:1},
+  {d:350*LY,x:'Cahaya dari sini berangkat pada 1670-an, saat Ole Rømer pertama kali menunjukkan bahwa cahaya punya kecepatan.'},
+ ]},
+{name:'Bima Sakti',scale:100*LY,unit:'1 piksel = 100 tahun cahaya',from:'dari Matahari',bg:'#0a0712',tint:'#ff9ec4',
+ gate:{x:'×10.000',h:'Galaksi kita',p:['Setiap piksel kini mewakili 100 tahun cahaya. Seluruh bagian sebelumnya, sejauh 550 tahun cahaya, muat dalam kurang dari 6 piksel.','Kita tinggal di piringan berisi ratusan miliar bintang. Setelahnya barulah kekosongan yang sesungguhnya.']},
+ objs:[
+  {d:550*LY,t:'star',r:4,c:'#ff6b3d',n:'Betelgeuse',dist:'5,5 piksel'},
+  {d:1344*LY,t:'gal',w:22,h:16,c:'rgba(255,130,170,.8)',n:'Nebula Orion',note:'Tempat lahirnya bintang-bintang baru.'},
+  {d:6500*LY,t:'gal',w:14,h:10,c:'rgba(160,220,255,.85)',n:'Nebula Kepiting',note:'Sisa ledakan bintang (supernova) yang disaksikan manusia pada tahun 1054.'},
+  {d:22200*LY,t:'star',r:7,c:'#fff3d6',n:'M13',note:'Sasaran pesan Arecibo. Pesannya tiba sekitar 22.000 tahun lagi.'},
+  {d:26670*LY,t:'star',r:10,c:'#ffd27a',glow:'0 0 30px 10px rgba(255,200,120,.5)',n:'Sagittarius A*',note:'Lubang hitam raksasa di pusat galaksi Bima Sakti, dengan massa 4 juta kali Matahari. Kita melihat wujudnya pada zaman es terakhir.'},
+  {d:76000*LY,t:'line',n:'Tepi jauh piringan',dist:'~76.000 tahun cahaya',note:'Galaksi Bima Sakti berakhir di sini. Setelahnya adalah ruang antargalaksi.'},
+  {d:160000*LY,t:'gal',w:40,h:24,c:'rgba(200,210,255,.7)',n:'Awan Magellan Besar',note:'Galaksi kecil yang mengorbit galaksi kita.'},
+  {d:200000*LY,t:'gal',w:26,h:16,c:'rgba(200,210,255,.6)',n:'Awan Magellan Kecil'},
+  {d:2.5e6*LY,t:'gal',w:120,h:40,c:'rgba(255,225,190,.8)',n:'Andromeda',note:'Galaksi besar terdekat, berisi satu triliun bintang, dan sedang bergerak ke arah kita. Tabrakan dengan galaksi Bima Sakti terjadi dalam ~4,5 miliar tahun.'},
+ ],
+ zones:[{a:0,b:76000*LY,k:'haze',n:'Bima Sakti'}],
+ notes:[
+  {d:115000*LY,x:'Seluruh Bima Sakti muat dalam 760 piksel pertama tadi, dan galaksi pun sebagian besar isinya kosong.',bt:1},
+  {d:300000*LY,x:'Selamat datang di ruang antargalaksi. Dibandingkan dengan tempat ini, celah antarbintang terasa ramai.'},
+  {d:800000*LY,x:'Kosong. Hanya ada beberapa atom per meter kubik.',bt:1},
+  {d:1.4e6*LY,x:'Cahaya Galaksi Andromeda yang kita lihat sekarang berangkat 2,5 juta tahun lalu, jauh sebelum manusia modern (Homo sapiens) muncul di Bumi.'},
+  {d:2.0e6*LY,x:'Masih terus.',bt:1},
+ ]},
+{name:'Alam semesta',scale:MY,unit:'1 piksel = 1 juta tahun cahaya',from:'dari Bima Sakti',bg:'#020204',tint:'#ff9a5c',noLight:1,
+ gate:{x:'×10.000',h:'Perkecil terakhir kali',p:['Setiap piksel kini mewakili satu juta tahun cahaya. Seluruh Bima Sakti tinggal sepersepuluh piksel, dan Andromeda berjarak 2,5 piksel.','Ini bentangan terakhir.']},
+ objs:[
+  {d:2.5e6*LY,t:'gal',w:8,h:4,c:'rgba(255,225,190,.9)',n:'Andromeda',dist:'2,5 piksel'},
+  {d:54e6*LY,t:'gal',w:26,h:16,c:'rgba(255,230,200,.7)',n:'Gugus Virgo',note:'Lebih dari seribu galaksi.'},
+  {d:250e6*LY,t:'line',n:'Laniakea',dist:'lebarnya ~520 juta tahun cahaya',note:'Supergugus galaksi, berisi 100.000 galaksi yang mengalir ke arah titik yang sama.'},
+  {d:321e6*LY,t:'gal',w:30,h:20,c:'rgba(230,220,255,.6)',n:'Gugus Coma',note:'Tempat petunjuk materi gelap pertama kali disadari, pada 1933.'},
+  {d:1e9*LY,t:'gal',w:60,h:14,c:'rgba(200,210,255,.45)',n:'Tembok Besar Sloan',note:'Kumpulan galaksi yang tersusun memanjang seperti tembok. Panjangnya sekitar 1,4 miliar tahun cahaya, salah satu struktur terbesar yang diketahui.'},
+  {d:13.8e9*LY,t:'line',n:'13,8 miliar tahun cahaya',note:'Sejauh inilah cahaya bisa melaju sejak Dentuman Besar (Big Bang). Namun alam semesta terus mengembang, jadi tepinya lebih jauh lagi.'},
+  {d:34e9*LY,t:'craft',n:'JADES-GS-z14-0',dist:'~34 miliar tahun cahaya (jarak kini)',note:'Salah satu galaksi terjauh yang diketahui. Kita melihat wujudnya 300 juta tahun setelah Dentuman Besar (Big Bang).'},
+ ],
+ zones:[{a:44.5e9*LY,b:46.5e9*LY,k:'wall',n:'Latar gelombang mikro kosmik, cahaya tertua yang ada'}],
+ notes:[
+  {d:620e6*LY,x:'Galaksi berkumpul dalam gugus, dan gugus tersusun dalam filamen. Di antaranya ada rongga kosong selebar ratusan juta tahun cahaya.',bt:1},
+  {d:200e6*LY,x:'Cahaya dari sini berangkat saat dinosaurus masih hidup.'},
+  {d:3e9*LY,x:'Cahaya dari sini berangkat saat kehidupan di Bumi baru berupa mikroba.'},
+  {d:6e9*LY,x:'Cahaya dari sini berangkat sebelum Bumi ada.'},
+  {d:8e9*LY,x:'Setelah titik ini, setiap titik cahaya di langit adalah galaksi, bukan bintang.',bt:1},
+  {d:20e9*LY,x:'Kita melihat galaksi-galaksi ini dalam wujudnya di masa lalu, bukan wujudnya sekarang.'},
+  {d:28e9*LY,x:'Cahaya yang berangkat dari sini hari ini tidak akan pernah sampai ke kita. Alam semesta mengembang terlalu cepat.',bt:1},
+ ]},
+];
+
+/* ---------- layout ---------- */
+const world=document.getElementById('world'),track=document.getElementById('track');
+let VW=innerWidth;
+let END_W=VW<900?VW:Math.max(900,VW);
+let X=0;
+CH.forEach((c,i)=>{
+  c.i=i;c.start=X;
+  const V0=VW>=1800?1356:VW;c.introW=i===0?Math.round(Math.max(560,V0*.7)):Math.max(V0,V0<700?760:1100);
+  c.O=X+c.introW;
+  const ds=[...c.objs.map(o=>o.d),...(c.notes||[]).map(n=>n.d),...(c.zones||[]).map(z=>z.b)];
+  c.max=Math.max(...ds);
+  c.end=c.O+c.max/c.scale+(i===CH.length-1?0:1300);
+  X=c.end;
+});
+const endX=X;let TOTAL=X+END_W;
+world.style.width=TOTAL+'px';
+const px=(c,d)=>c.O+d/c.scale;
+const esc=s=>String(s).replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
+
+let h='';
+function rng(a){return()=>{a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+function belt(w,icy){
+  const R=rng(Math.round(w)),pal=icy?['#cfdcef','#a7b7cf','#e6cdbd','#8fa3bf']:['#c3b49b','#8f8576','#ddd0ba','#a3907a','#6f665c'];
+  const n=Math.round(w*(icy?.55:.38));let c='';
+  for(let i=0;i<n;i++){
+    let u=R();if(R()>Math.pow(Math.sin(Math.PI*u),.7))u=R();
+    const g=(R()+R()+R()+R()-2)/2;const y=50+g*38;
+    const r=(.45+2.3*Math.pow(R(),5)).toFixed(2),o=(.3+.65*R()).toFixed(2);
+    c+=`<circle cx="${(u*w).toFixed(1)}" cy="${y.toFixed(1)}%" r="${r}" fill="${pal[(R()*pal.length)|0]}" opacity="${o}"/>`;
+  }
+  return `<svg class="bf" width="${w}" height="100%" aria-hidden="true">${c}</svg>`;
+}
+CH.forEach(c=>{
+  if(c.gate){
+    h+=`<section class="gate" style="left:${c.start}px;width:${c.introW}px"><div class="bab"><span>Bagian ${c.i+1} dari ${CH.length}</span><b><i class="pn">${c.i+1}. </i>${c.name}</b></div><div class="x">${c.gate.x}</div><h2>${c.gate.h}</h2>${c.gate.p.map(p=>`<p>${p}</p>`).join('')}<div class="k">${c.unit}</div></section>`;
+  }
+  (c.zones||[]).forEach(z=>{
+    const a=px(c,z.a),w=Math.max(2,(z.b-z.a)/c.scale);
+    h+=`<div class="zone ${z.k}" style="left:${a}px;width:${w}px">${z.k==='belt'?belt(w,z.icy):''}<div class="zl">${z.n}</div></div>`;
+  });
+
+  c.objs.slice().sort((a,b)=>a.d-b.d).forEach(o=>{
+    const x=px(c,o.d);
+    let el='',r=0;
+    if(o.t==='earth'){const s=o.s/c.scale;h+=`<div class="o" style="left:${x}px;z-index:0"><div class="b earth" style="width:${s}px;height:${s}px"><canvas id="globe"></canvas></div></div>`;return}
+    if(o.t==='body'){
+      const s=Math.max(3,o.s/c.scale);r=s/2;
+      const bg=o.k==='moon'?'':`background:${grad(o.c[0],o.c[1])};`;
+      if(o.k==='moon'){el=`<div class="b moon" style="width:${s}px;height:${s}px"><canvas data-k="1" data-big="1" data-t="2.4" data-l="1" style="width:100%;height:100%;display:block"></canvas></div>`}
+      const sh=o.glow?`box-shadow:${o.glow};`:(s<8?'box-shadow:0 0 0 5px rgba(255,255,255,.06),0 0 10px rgba(255,255,255,.25);':'');
+      if(o.k!=='moon')el=`<div class="b ${o.k||''}" style="width:${s}px;height:${s}px;${bg}${sh}"></div>`;
+      if(o.ring) el+=`<div class="b" style="width:${s*2.3}px;height:${s*.55}px;border:2px solid rgba(230,210,160,.55);transform:translate(-50%,-50%) rotate(-12deg)"></div>`;
+    }
+    if(o.t==='sat') el=`<div class="sat"${o.col?` style="background:${o.col};box-shadow:0 0 12px ${o.col}"`:''}></div>`;
+    if(o.t==='craft') el='<div class="craft"></div>';
+    if(o.t==='star'){r=o.r;el=`<div class="star" style="width:${o.r}px;height:${o.r}px;background:${o.c};box-shadow:${o.glow||`0 0 ${o.r*1.6}px ${o.r/3}px ${o.c}`}"></div>`}
+    if(o.t==='gal'){r=o.h/2;el=`<div class="gal" style="width:${o.w}px;height:${o.h}px;background:radial-gradient(ellipse,#fff 0,${o.c} 30%,transparent 70%)"></div>`}
+    if(o.g){(c.grp=c.grp||[]).push(o);if(o.t==='sat')el='<div class="sat" style="width:5px;height:5px"></div>';h+=`<div class="o" style="left:${x}px">${el}</div>`;return}
+    const dist=o.dist||fmtD(o.d);
+    const pic=o.pk!=null&&o.t==='body'&&o.k!=='moon'?`<canvas class="pt" data-k="${o.pk}" data-s="44"${o.ring?' data-ring="1"':''}></canvas>`:o.pic?picHTML(o.pic):'';
+    const body=`${pic}<div><b>${esc(o.n)}</b><s>${esc(dist)}</s>${o.note?`<span>${esc(o.note)}</span>`:''}</div>`;
+    if(o.t==='line'){
+      h+=`<div class="vline" style="left:${x}px"></div><div class="card lc" data-x="${x}" data-r="8" style="left:${x}px;border:0;padding-left:10px">${body}</div>`;
+      return;
+    }
+    if(r>300){
+      h+=`<div class="o" style="left:${x}px">${el}</div><div class="card big" style="left:${x-r-300}px"><b style="font-size:34px">${esc(o.n)}</b><s>${esc(dist)}</s><span>${esc(o.note||'')}</span></div>`;
+      return;
+    }
+    h+=`<div class="o" style="left:${x}px">${el}</div><div class="card" data-x="${x}" data-r="${Math.max(r,6)}" style="left:${x}px">${body}</div>`;
+  });
+  if(c.grp){const x0=px(c,c.grp[0].d);if(c.i===0)h+=orbHTML(x0);h+=`<div class="card grp${c.i===0?' g0':''}" data-x="${x0}" data-r="6" style="left:${x0}px">${c.grp.find(o=>o.pk===0)?'<canvas class="pt gp" data-k="0" data-s="44" data-t="2.2"></canvas>':''}${c.i===0?`<div class="gpic">${ORB.slice(0,2).map(orb1).join('')}</div>`:''}<b>${c.grpT}</b><s>${c.grpS||`Semuanya dalam ${fmtN(c.grp.at(-1).d/c.scale)} piksel dari permukaan`}</s><ul>${c.grp.map(o=>`<li><i>${esc(o.n)}</i><em>${esc(o.gd||fmtN(o.d)+' km')}</em><span>${esc(o.note)}</span></li>`).join('')}</ul></div>`}
+  (c.notes||[]).forEach(n=>{h+=`<div class="note ${n.bt?'bt':'t'}${n.hp?' hp':''}${n.cls?' '+n.cls:''}" style="left:${px(c,n.d)}px;${n.hp?`--hx:${px(c,n.hp)+12}px;`:''}${n.st||''}">${n.x}</div>`});
+  if(c.i>1){
+    const p=CH[c.i-1],w=p.max/c.scale;
+    h+=`<div class="brk" style="left:${c.O}px;width:${Math.max(2,w)}px"><em>← seluruh bagian sebelumnya (${w<1?'kurang dari satu piksel':fmtN(w)+' px'})</em></div>`;
+  }
+});
+const totalPx=46.5e9*LY;
+const screenLy=totalPx/10/96*0.0254/1000/LY;
+h+=`<section class="end" style="left:${endX}px;width:${END_W}px">
+<h2>Batas alam semesta <br>yang bisa diamati manusia.</h2>
+<p>Alam semesta yang bisa diamati manusia membentang sekitar 46,5 miliar tahun cahaya ke segala arah. Cahaya dari luar batas ini belum sempat sampai ke kita.</p>
+<p>Cahaya oranye di sini menggambarkan cahaya tertua di alam semesta. Cahaya itu berangkat sekitar 13,8 miliar tahun lalu, sebelum ada satu bintang pun.</p>
+<p>Kamu menyeberanginya dalam ${fmtN(Math.round(TOTAL))} piksel.</p>
+<p class="xtra">Dengan skala bagian pertama, yaitu sepuluh kilometer per piksel, halaman ini butuh layar selebar kira-kira ${fmtN(screenLy)} tahun cahaya.</p>
+<div class="cta"><button id="share" class="pri">Bagikan perjalanan ini</button><button class="sec" id="home">Kembali ke Bumi</button></div><div class="sharemsg" id="sharemsg" role="status"></div></section>`;
+world.insertAdjacentHTML('beforeend',h);
+
+/* ---------- HUD ---------- */
+const $=id=>document.getElementById(id);
+$('pills').innerHTML=CH.map((c,i)=>`<button data-i="${i}" title="Bagian ${i+1}, ${esc(c.name)}"><small class="pb">Bagian ${i+1}</small><span class="pn">${i+1}. </span>${esc(c.name)}</button>`).join('');
+const curCh=x=>{for(let i=CH.length-1;i>=0;i--)if(x>=CH[i].start)return CH[i];return CH[0]};
+let lastCh=-1,scrolled=0,prevSL=0;
+const CMB=7000;
+function glow(sl){
+  const e=$('cmb'),p=Math.min(1,(sl-(endX-CMB))/CMB);
+  if(p<=0){if(e.style.opacity!=='0')e.style.opacity='0';return}
+  const a=5,z=VW<900?Math.max(VW*2.3,innerHeight*.95):VW*1.5,d=a*Math.pow(z/a,Math.pow(p,.9));
+  e.style.width=e.style.height=d.toFixed(1)+'px';e.style.left=(76+24*p*p)+'%';
+  e.style.opacity=(Math.min(1,p/.03)*(1-.4*p)).toFixed(3);
+  e.firstChild.style.opacity=Math.max(0,Math.min(1,(.95-p)/.55)).toFixed(3);
+}
+function hud(){
+  const sl=track.scrollLeft,x=sl+VW/2;
+  scrolled+=Math.abs(sl-prevSL);prevSL=sl;glow(sl);
+  const c=curCh(x);
+  if(c.i!==lastCh){
+    lastCh=c.i;document.body.style.backgroundColor=c.bg;document.body.style.setProperty('--cb',c.bg);document.body.style.setProperty('--tint',c.tint);
+    $('scale').textContent=c.unit;$('mname').textContent=`${c.i+1}. ${c.name}`;$('obab').innerHTML=$('obab2').innerHTML=`<span>Bagian ${c.i+1}</span><b>${c.name}</b>`;$('odo2').dataset.f=c.from;
+    document.querySelectorAll('#pills button').forEach((b,i)=>b.classList.toggle('on',i===c.i));
+  }
+  let km=Math.max(0,(Math.min(x,c.end)-c.O)*c.scale);
+  if(x>=endX){km=46.5e9*LY}
+  $('odo').textContent=fmtD(km);$('hr').classList.toggle('zero',km<=0);
+  const nar=innerWidth<390,see=`tampak seperti ${when(lookback(c,km))}`;
+  $('odo2').innerHTML=km<=0?c.from:nar?`<b>${see}</b>`:`${c.from} · <b>${see}</b>`;
+  $('prog').style.width=(Math.min(1,Math.max(0,(x-c.start)/(c.end-c.start)))*100)+'%';
+}
+
+/* ---------- sky ---------- */
+const cv=$('sky'),cx=cv.getContext('2d');let W,H,stars=[];
+function sizeSky(){
+  const r=devicePixelRatio||1;W=innerWidth;H=innerHeight;cv.width=W*r;cv.height=H*r;cx.setTransform(r,0,0,r,0,0);
+  stars=[];const n=Math.round(W*H/2600);
+  for(let i=0;i<n;i++){const z=Math.random();stars.push({x:Math.random()*W,y:Math.random()*H,r:z<.92?Math.random()*.9+.3:Math.random()*1.4+.9,a:Math.random()*.6+.25,f:z<.6?.004:z<.9?.012:.03})}
+}
+function drawSky(){
+  cx.clearRect(0,0,W,H);const sl=track.scrollLeft;
+  for(const s of stars){let x=(s.x-sl*s.f)%W;if(x<0)x+=W;cx.globalAlpha=s.a;cx.fillStyle='#e8eeff';cx.beginPath();cx.arc(x,s.y,s.r,0,6.283);cx.fill()}
+  cx.globalAlpha=1;
+}
+let raf=0;
+function onScroll(){if(raf)return;raf=requestAnimationFrame(()=>{raf=0;drawSky();hud()})}
+track.addEventListener('scroll',onScroll,{passive:true});
+
+/* ---------- input ---------- */
+track.addEventListener('wheel',e=>{
+  if(Math.abs(e.deltaY)>Math.abs(e.deltaX)){e.preventDefault();stopAuto();track.scrollLeft+=e.deltaY*(e.deltaMode===1?40:e.deltaMode===2?VW:1)*1.4}
+  else if(Math.abs(e.deltaX)>2)stopAuto();
+},{passive:false});
+let tx0=0,ty0=0,py=0,ax=null,vy=0,coast=0,samp=[];
+function coastStep(){let t=performance.now();const step=n=>{const dt=Math.min(40,n-t);t=n;track.scrollLeft+=vy*dt;vy*=Math.pow(.955,dt/16.7);if(Math.abs(vy)>.03)coast=requestAnimationFrame(step);else coast=0};coast=requestAnimationFrame(step)}
+track.addEventListener('touchstart',e=>{const t=e.touches[0];tx0=t.clientX;ty0=py=t.clientY;ax=null;vy=0;samp=[];if(coast){cancelAnimationFrame(coast);coast=0}stopAuto()},{passive:true});
+track.addEventListener('touchmove',e=>{const t=e.touches[0];
+  if(ax===null){const dx=Math.abs(t.clientX-tx0),dy=Math.abs(t.clientY-ty0);if(dx<6&&dy<6)return;ax=dy>dx?'y':'x'}
+  if(ax!=='y')return;e.preventDefault();
+  const n=performance.now(),d=(py-t.clientY)*1.8;track.scrollLeft+=d;py=t.clientY;
+  samp.push([n,track.scrollLeft]);while(samp.length>2&&n-samp[0][0]>100)samp.shift()},{passive:false});
+track.addEventListener('touchend',()=>{
+  if(ax==='y'&&samp.length>1){const n=performance.now(),l=samp[samp.length-1],f=samp[0];
+    if(n-l[0]<150&&l[0]>f[0]){vy=(l[1]-f[1])/(l[0]-f[0]);if(Math.abs(vy)>.1)coastStep()}}
+  ax=null},{passive:true});
+addEventListener('keydown',e=>{
+  const k=e.key;if(k===' '&&e.target.closest&&e.target.closest('button,a'))return;if(['ArrowRight','ArrowLeft','PageDown','PageUp',' ','Home','End'].indexOf(k)<0)return;
+  e.preventDefault();stopAuto();
+  if(k==='Home')return void(track.scrollLeft=0);
+  if(k==='End')return void(track.scrollLeft=TOTAL);
+  const dir=(k==='ArrowLeft'||k==='PageUp'||(k===' '&&e.shiftKey))?-1:1;
+  track.scrollBy({left:dir*VW*(k.startsWith('Page')||k===' '?.9:.4),behavior:'smooth'});
+});
+$('pills').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;b.blur();stopAuto();track.scrollLeft=CH[+b.dataset.i].start});
+const SHARE_URL=location.href.split(/[?#]/)[0],SHARE_TXT='Saya baru saja menjelajah dari Bumi sampai batas alam semesta yang bisa diamati manusia, dengan skala sebenarnya.';
+document.addEventListener('click',async e=>{
+  if(e.target.id==='home'){stopAuto();track.scrollLeft=0}
+  if(e.target.id==='share'){
+    const m=$('sharemsg');
+    try{await navigator.clipboard.writeText(SHARE_TXT+' '+SHARE_URL);m.textContent='Tautan disalin. Tempelkan di mana saja.'}
+    catch(_){m.textContent=SHARE_URL}
+  }
+});
+
+/* ---------- phone menu ---------- */
+const openMenu=o=>{$('menu').classList.toggle('open',o);$('mbar').setAttribute('aria-expanded',o)};
+$('mbar').addEventListener('click',()=>openMenu(!$('menu').classList.contains('open')));
+$('menu').addEventListener('click',e=>{if(e.target.closest('button'))openMenu(false)});
+document.addEventListener('pointerdown',e=>{if(!e.target.closest('#hb'))openMenu(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')openMenu(false)});
+
+/* ---------- autopilot ---------- */
+let mode=null,pos=0,t0=0,msgT=0;
+const msg=(s)=>{const m=$('msg');m.textContent=s;m.classList.add('show');clearTimeout(msgT);msgT=setTimeout(()=>m.classList.remove('show'),5200)};
+function stopAuto(){if(!mode)return;mode=null;$('mmode').textContent='';document.querySelectorAll('.auto button').forEach(b=>b.classList.remove('on'))}
+/* kotak autopilot menyala saat catatan "Capek ngescroll?" tampil */
+{const n=[...document.querySelectorAll('.note')].find(e=>e.querySelector('.dsk')&&/Autopilot/.test(e.textContent));
+if(n&&'IntersectionObserver' in window)new IntersectionObserver(q=>document.body.classList.toggle('lit',q[q.length-1].isIntersecting),{threshold:.35}).observe(n)}
+/* Jelajah: pelan di dekat tulisan sesuai panjang bacaannya, lebih cepat di ruang kosong */
+const FAST=3200,READ=130;let zones=null,cruV=0;
+function paceAt(z,p){let k=1/FAST,cap=FAST;for(const o of z)if(o.a<=p){if(o.b>p)k+=o.k;if(o.c>p)cap=READ}return Math.min(cap,1/k)}
+function readZones(){
+  const sl=track.scrollLeft,W=innerWidth,z=[];
+  document.querySelectorAll('.card,.note,.gate,.zl').forEach(e=>{
+    const n=(e.innerText.match(/[^\s·]+/g)||[]).length;if(!n)return;
+    const q=(e.classList.contains('gate')?[...e.children]:[e]).map(k=>k.getBoundingClientRect()).filter(k=>k.width);
+    if(!q.length)return;
+    const l=Math.min(...q.map(k=>k.left))+sl,r=Math.max(...q.map(k=>k.right))+sl,m=Math.min(16,W*.03);
+    let a=r+m-W,b=l-m;const min=W*.45;if(b-a<min){const c=(a+b)/2;a=c-min/2;b=c+min/2}
+    if(b<=0)return;
+    const T=Math.min(10,(e.classList.contains('zl')?2.2:.8)+n/4);
+    /* layar lebar: selama dibaca, geraknya paling cepat READ piksel per detik */
+    z.push({a,b,k:T/(b-a),c:W>=900?Math.min(b,a+Math.min(13,T*1.25+1.2)*READ):0});
+  });
+  z.push({a:endX-CMB,b:endX+1,k:15/CMB},{a:endX-W*.7,b:endX+1,k:4/(W*.7)});
+  z.forEach(o=>{o.v=paceAt(z,o.a)});
+  return z;
+}
+function cruiseV(p,dt){
+  if(!zones)zones=readZones();
+  let lim=paceAt(zones,p);
+  for(const z of zones)if(z.a>p)lim=Math.min(lim,z.v+2.2*(z.a-p));
+  cruV=lim<cruV?lim:Math.min(lim,cruV+Math.max(60,cruV*1.6)*dt);
+  return cruV;
+}
+addEventListener('resize',()=>setTimeout(()=>{zones=null},250));
+function step(t){
+  if(!mode)return;
+  const dt=Math.min(.05,(t-t0)/1000);t0=t;
+  const x=pos+VW/2,c=curCh(x);
+  let v=mode==='cruise'?cruiseV(pos,dt):mode==='warp'?24000:(x<c.O?2200:C/c.scale);
+  if(mode==='light'&&c.i!==step.ci&&x>=c.O){step.ci=c.i;const v2=C/c.scale;
+    msg(v2>=1?`Dengan kecepatan cahaya, di sini kamu bergerak ${fmtN(v2)} piksel per detik.`:`Dengan kecepatan cahaya, kini kamu hanya bergerak ${v2<.001?v2.toLocaleString('id-ID',{maximumSignificantDigits:2}):fmtN(v2,v2<.01?4:2)} piksel per detik. Menyeberangi bagian ini butuh ${fmtT(c.max/C)}. Coba Warp.`)}
+  pos=Math.min(TOTAL-VW,pos+v*dt);track.scrollLeft=pos;
+  if(pos>=TOTAL-VW-1){stopAuto();return}
+  requestAnimationFrame(step);
+}
+document.querySelector('.auto').addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;b.blur();
+  const m=b.dataset.m;
+  if(mode===m){stopAuto();return}
+  stopAuto();mode=m;b.classList.add('on');$('mmode').textContent=b.textContent;pos=track.scrollLeft;step.ci=-1;zones=null;cruV=60;t0=performance.now();
+  if(m==='light'&&curCh(pos+VW/2).i===0)msg(`Kecepatan cahaya setara ${fmtN(C/CH[0].scale)} piksel per detik. Bulan berjarak 1,3 detik.`);
+  requestAnimationFrame(step);
+});
+
+/* ---------- planets, drawn on the GPU (one shader for every body) ---------- */
+const PLANET_FS=`precision highp float;uniform vec2 R;uniform float t,K;uniform vec3 L;
+float h3(vec3 p){p=fract(p*.3183099+vec3(.71,.113,.419));p*=17.;return fract(p.x*p.y*p.z*(p.x+p.y+p.z));}
+float vn(vec3 x){vec3 i=floor(x),f=fract(x);f=f*f*(3.-2.*f);
+ return mix(mix(mix(h3(i),h3(i+vec3(1,0,0)),f.x),mix(h3(i+vec3(0,1,0)),h3(i+vec3(1,1,0)),f.x),f.y),
+            mix(mix(h3(i+vec3(0,0,1)),h3(i+vec3(1,0,1)),f.x),mix(h3(i+vec3(0,1,1)),h3(i+vec3(1,1,1)),f.x),f.y),f.z);}
+float fbm(vec3 p,int o){float a=.5,s=0.,n=0.;for(int i=0;i<6;i++){if(i>=o)break;s+=a*vn(p);n+=a;a*=.5;p*=2.03;}return s/n;}
+vec3 roty(vec3 b,float r){float c=cos(r),s=sin(r);return vec3(b.x*c+b.z*s,b.y,-b.x*s+b.z*c);}
+float crat(vec3 v){return 1.-.28*smoothstep(.72,.9,vn(v*22.))+.18*smoothstep(.93,.99,vn(v*45.));}
+void main(){
+ vec2 q=gl_FragCoord.xy/R*2.-1.;float r2=dot(q,q);
+ if(r2>1.){gl_FragColor=vec4(0);return;}
+ float nz=sqrt(1.-r2);vec3 n=vec3(q,nz);
+ float d=dot(n,normalize(L));
+ float tl=K<.5?.41:.2,ct=cos(tl),st=sin(tl);
+ vec3 b=vec3(n.x*ct+n.y*st,n.y*ct-n.x*st,n.z);
+ vec3 v=roty(b,t);
+ float df=smoothstep(-.1,.18,d),sh=.45+.75*max(d,0.);
+ vec3 c;float a=clamp((1.-sqrt(r2))*R.x*.5,0.,1.);
+ if(K<.5){ /* Earth */
+  float al=abs(asin(clamp(v.y,-1.,1.)))*57.2958;const float T=.555;
+  float wx=fbm(v*1.5+vec3(9,0,0),2)-.5;float h=fbm(v*1.9+vec3(wx*1.2,3.1,-wx),6);
+  float ice=al+(fbm(v*6.,3)-.5)*14.;float land=smoothstep(T-.0025,T+.0025,h);
+  vec3 oc=mix(vec3(8,42,98),vec3(28,118,170),smoothstep(T-.14,T,h))/255.;oc=mix(oc,vec3(.87,.87,.93),smoothstep(71.,74.,ice));
+  float m=fbm(v*3.+vec3(17,0,0),3),e=clamp((h-T)/.16,0.,1.);
+  float des=smoothstep(.52,.42,m)*smoothstep(8.,18.,al)*smoothstep(42.,30.,al);
+  vec3 lc=mix(mix(vec3(58,118,64),vec3(92,112,68),e),vec3(206,170,108),des)/255.;
+  lc=mix(lc,vec3(150,130,110)/255.,smoothstep(.75,1.,e));lc=mix(lc,vec3(.93,.93,.96),smoothstep(62.,66.,ice));
+  vec3 col=mix(oc,lc,land);vec3 vc=roty(b,t*1.15);
+  float cw=fbm(vc*2.+vec3(40,0,0),2);float ca=smoothstep(.5,.7,fbm(vc*vec3(3.2,5.,3.2)+vec3(cw*2.2,cw,0),6))*.9;
+  float city=0.;
+  if(land>0.&&df<1.)city=clamp((fbm(v*48.,2)-.64)*5.,0.,1.)*smoothstep(.5,.8,vn(v*160.))*(1.-des*.8)*(1.-smoothstep(56.,62.,ice))*land*.8;
+  vec3 dayc=mix(col*sh,vec3(sh),ca);
+  vec3 night=vec3(6,12,30)/255.+col*vec3(.05,.06,.12)+city*vec3(1.3,.92,.4)*(1.-ca*.8)+ca*vec3(14,18,30)/255.;
+  c=mix(night,dayc,df)+pow(1.-nz,2.6)*(.25+df*.9)*vec3(90,160,255)/255.;
+  gl_FragColor=vec4(c*a,a);return;
+ }
+ vec3 alb;float lat=v.y,atm=0.;vec3 atc=vec3(1);
+ float tb=fbm(v*vec3(3.,12.,3.),4);
+ if(K<1.5){ /* Moon */
+  float mar=smoothstep(.55,.63,fbm(v*1.3+5.,4));
+  alb=mix(vec3(.74,.72,.68),vec3(.38,.37,.36),mar)*(.8+.35*fbm(v*2.5,4))*crat(v);
+ }else if(K<2.5){ /* Mercury */
+  alb=vec3(.62,.57,.52)*(.72+.45*fbm(v*3.,4))*crat(v);
+ }else if(K<3.5){ /* Venus */
+  float w=fbm(v*vec3(2.,6.,2.),4);
+  alb=mix(vec3(.95,.86,.62),vec3(.8,.63,.4),fbm(vec3(v.x*2.,v.y*7.+w*2.5,v.z*2.),5));atm=.6;atc=vec3(1.,.85,.55);
+ }else if(K<4.5){ /* Mars */
+  alb=mix(vec3(.78,.38,.19),vec3(.46,.22,.13),smoothstep(.45,.6,fbm(v*2.2,5)))*(.85+.3*fbm(v*8.,3));
+  alb=mix(alb,vec3(.95,.93,.92),smoothstep(.86,.9,abs(v.y)+(fbm(v*5.,2)-.5)*.1));atm=.25;atc=vec3(1.,.6,.45);
+ }else if(K<5.5){ /* Jupiter */
+  float bd=sin(lat*19.+tb*3.2)*.5+.5;
+  alb=mix(vec3(.9,.82,.7),vec3(.66,.46,.32),bd);alb=mix(alb,vec3(.97,.95,.9),smoothstep(.75,.95,fbm(v*vec3(6.,20.,6.),3))*.5);
+  float sp=length(v-normalize(vec3(.55,-.36,.75)));alb=mix(alb,vec3(.78,.38,.24),smoothstep(.16,.09,sp));atm=.3;atc=vec3(1.,.9,.75);
+ }else if(K<6.5){ /* Saturn */
+  float bd=sin(lat*15.+tb*1.6)*.5+.5;alb=mix(vec3(.95,.87,.68),vec3(.8,.68,.48),bd);atm=.3;atc=vec3(1.,.92,.75);
+ }else if(K<7.5){ /* Uranus */
+  alb=mix(vec3(.66,.88,.9),vec3(.6,.82,.86),sin(lat*8.)*.5+.5);atm=.5;atc=vec3(.7,.95,1.);
+ }else if(K<8.5){ /* Neptune */
+  float bd=sin(lat*11.+tb*2.)*.5+.5;alb=mix(vec3(.27,.45,.9),vec3(.15,.27,.7),bd);
+  alb=mix(alb,vec3(.08,.12,.4),smoothstep(.14,.08,length(v-normalize(vec3(-.3,-.35,.88)))));
+  alb=mix(alb,vec3(.9,.95,1.),smoothstep(.7,.85,fbm(v*vec3(4.,16.,4.),3))*.4);atm=.5;atc=vec3(.55,.75,1.);
+ }else if(K<9.5){ /* Pluto */
+  alb=vec3(.78,.66,.54)*(.75+.4*fbm(v*3.,4));
+  alb=mix(alb,vec3(.42,.24,.16),smoothstep(.55,.62,fbm(v*2.+9.,4))*smoothstep(.5,.2,abs(v.y)));
+  alb=mix(alb,vec3(.96,.92,.84),smoothstep(.86,.92,dot(v,normalize(vec3(-.55,.15,.82)))+fbm(v*6.,2)*.08)*.85);
+ }else if(K<10.5){ /* Ceres */
+  alb=vec3(.46,.45,.44)*(.8+.35*fbm(v*3.,4))*crat(v);alb=mix(alb,vec3(1.),smoothstep(.08,.04,length(v-normalize(vec3(.2,.3,.93)))));
+ }else if(K<11.5){ /* Sun */
+  float g=fbm(v*14.,4);vec3 s=mix(vec3(1.,.55,.12),vec3(1.,.96,.75),g)*(.55+.45*pow(nz,.45));
+  gl_FragColor=vec4(s*a,a);return;
+ }else{ /* Sedna */
+  alb=vec3(.74,.36,.25)*(.75+.4*fbm(v*3.,4))*crat(v);
+ }
+ c=alb*(.03+1.05*max(d,0.))+pow(1.-nz,2.4)*atm*smoothstep(-.3,.4,d)*atc;
+ gl_FragColor=vec4(c*a,a);
+}`;
+function makeGL(cvs){
+  let gl;try{gl=cvs.getContext('webgl',{premultipliedAlpha:true,antialias:false,preserveDrawingBuffer:true})}catch(_){}
+  if(!gl)return null;
+  const sh=(ty,src)=>{const s=gl.createShader(ty);gl.shaderSource(s,src);gl.compileShader(s);return gl.getShaderParameter(s,gl.COMPILE_STATUS)?s:null};
+  const v=sh(gl.VERTEX_SHADER,'attribute vec2 a;void main(){gl_Position=vec4(a,0.,1.);}'),f=sh(gl.FRAGMENT_SHADER,PLANET_FS);if(!v||!f)return null;
+  const pr=gl.createProgram();gl.attachShader(pr,v);gl.attachShader(pr,f);gl.linkProgram(pr);
+  if(!gl.getProgramParameter(pr,gl.LINK_STATUS))return null;
+  gl.useProgram(pr);
+  const buf=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,buf);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);
+  const loc=gl.getAttribLocation(pr,'a');gl.enableVertexAttribArray(loc);gl.vertexAttribPointer(loc,2,gl.FLOAT,false,0,0);
+  const u={R:gl.getUniformLocation(pr,'R'),t:gl.getUniformLocation(pr,'t'),K:gl.getUniformLocation(pr,'K'),L:gl.getUniformLocation(pr,'L')};
+  return {gl,cvs,draw(w,k,t,L){if(cvs.width!==w){cvs.width=cvs.height=w}gl.viewport(0,0,w,w);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT);gl.uniform2f(u.R,w,w);gl.uniform1f(u.K,k);gl.uniform1f(u.t,t);gl.uniform3f(u.L,L[0],L[1],L[2]);gl.drawArrays(gl.TRIANGLES,0,3)}};
+}
+const EARTH_L=[.8,-.18,-.55],SUN_L=[-.8,.15,.58];
+function glGlobe(cvs){
+  const P=makeGL(cvs);if(!P)return false;
+  const small=innerWidth<700;let scale=Math.min(devicePixelRatio||1,small?1.25:2);
+  const W=()=>Math.round((cvs.clientWidth||1274)*scale);
+  let rot=1.2,last=0,vis=true,slow=0;
+  const draw=()=>P.draw(W(),0,rot,EARTH_L);
+  draw();
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.getElementById('track').addEventListener('scroll',e=>{vis=e.target.scrollLeft<CH[0].O+innerWidth},{passive:true});
+  function loop(now){
+    if(vis&&now-last>(small?50:33)){
+      const dt=Math.min(.1,(now-last)/1000);last=now;rot+=dt*2*Math.PI/180;
+      const t0=performance.now();draw();P.gl.finish();
+      if(performance.now()-t0>28&&++slow>4&&scale>.75){scale*=.75;slow=0}
+    }
+    requestAnimationFrame(loop);
+  }
+  if(!reduce)requestAnimationFrame(n=>{last=n;loop(n)});
+  return true;
+}
+function paintPortraits(){
+  const P=makeGL(document.createElement('canvas'));
+  const dpr=Math.min(devicePixelRatio||1,2);
+  document.querySelectorAll('canvas[data-k]').forEach(c=>{
+    const k=+c.dataset.k,css=c.clientWidth||+c.dataset.s||44,w=Math.round(css*dpr);
+    const ring=c.dataset.ring==='1',big=c.dataset.big==='1';
+    c.width=Math.round((ring?1.4:1)*w);c.height=w;
+    const g=c.getContext('2d');
+    if(!P){ // no WebGL: a simple shaded disc
+      g.fillStyle=c.dataset.c||'#999';g.beginPath();g.arc(c.width/2,w/2,w/2,0,7);g.fill();return;
+    }
+    const p=ring?Math.round(w*.62):w;P.draw(p,k,c.dataset.t?+c.dataset.t:.6,c.dataset.l?[.75,.25,.6]:big?EARTH_L:SUN_L);
+    const ox=(c.width-p)/2,oy=(w-p)/2;
+    const ringDraw=(front)=>{g.save();g.translate(c.width/2,w/2);g.rotate(-.2);g.beginPath();
+      if(front)g.rect(-c.width,0,c.width*2,c.width);else g.rect(-c.width,-c.width,c.width*2,c.width);g.clip();
+      for(let i=0;i<5;i++){g.strokeStyle=`rgba(${230-i*12},${210-i*14},${165-i*16},${.65-i*.08})`;g.lineWidth=p*.04;g.beginPath();g.ellipse(0,0,p*(.72+i*.08),p*(.16+i*.02),0,0,7);g.stroke()}
+      g.restore()};
+    if(ring)ringDraw(false);
+    g.drawImage(P.cvs,0,0,p,p,ox,oy,p,p);
+    if(ring)ringDraw(true);
+  });
+}
+
+/* ---------- fallback Earth without WebGL ---------- */
+{
+const cvs=document.getElementById('globe');
+if(cvs&&!glGlobe(cvs)){
+const N=Math.min(900,Math.round(cvs.clientWidth||760)),g=cvs.getContext('2d');cvs.width=N;cvs.height=N;
+const TW=1024,TH=512,PI=Math.PI;
+const hsh=(x,y,z)=>{let h=Math.imul(x,374761393)^Math.imul(y,668265263)^Math.imul(z,1440662683);h=Math.imul(h^(h>>>13),1274126177);h^=h>>>16;return (h&0xffff)/65535};
+const sm=t=>t*t*(3-2*t);
+const l3=(a,b,t)=>a+(b-a)*t;
+function vn(x,y,z){const xi=Math.floor(x),yi=Math.floor(y),zi=Math.floor(z),xf=sm(x-xi),yf=sm(y-yi),zf=sm(z-zi);
+  return l3(l3(l3(hsh(xi,yi,zi),hsh(xi+1,yi,zi),xf),l3(hsh(xi,yi+1,zi),hsh(xi+1,yi+1,zi),xf),yf),
+           l3(l3(hsh(xi,yi,zi+1),hsh(xi+1,yi,zi+1),xf),l3(hsh(xi,yi+1,zi+1),hsh(xi+1,yi+1,zi+1),xf),yf),zf)}
+function fbm(x,y,z,o){let a=.5,f=1,s=0,n=0;for(let i=0;i<o;i++){s+=a*vn(x*f,y*f,z*f);n+=a;a*=.5;f*=2.03}return s/n}
+const ss=(a,b,x)=>{const t=Math.min(1,Math.max(0,(x-a)/(b-a)));return t*t*(3-2*t)};
+const DAY=new Uint8ClampedArray(TW*TH*3),CLD=new Uint8Array(TW*TH),CITY=new Uint8Array(TW*TH);
+const T=.555;
+for(let j=0;j<TH;j++){const lat=(.5-(j+.5)/TH)*PI,cl=Math.cos(lat),sl=Math.sin(lat),al=Math.abs(lat)*180/PI;
+ for(let i=0;i<TW;i++){const lo=(i+.5)/TW*2*PI,x=cl*Math.cos(lo),y=sl,z=cl*Math.sin(lo),k=j*TW+i;
+  const wx=fbm(x*1.5+9,y*1.5,z*1.5,2)-.5;
+  const h=fbm(x*1.9+wx*1.2,y*1.9+3.1,z*1.9-wx,5);
+  const ice=al+(fbm(x*6,y*6,z*6,2)-.5)*14;
+  let r,gg,b;
+  if(h>T){
+    const m=fbm(x*3+17,y*3,z*3,3),e=Math.min(1,(h-T)/.16);
+    const desert=ss(.52,.42,m)*ss(8,18,al)*ss(42,30,al);
+    r=l3(l3(58,92,e),206,desert);gg=l3(l3(118,112,e),170,desert);b=l3(l3(64,68,e),108,desert);
+    if(e>.75){const t=(e-.75)/.25;r=l3(r,150,t);gg=l3(gg,130,t);b=l3(b,110,t)}
+    if(ice>64){r=gg=236;b=244}
+    const c=fbm(x*48,y*48,z*48,2);if(c>.6&&ice<60)CITY[k]=Math.min(255,(c-.6)*900*(1-desert*.7));
+  }else{
+    const d=ss(T-.14,T,h);
+    r=l3(8,28,d);gg=l3(42,118,d);b=l3(98,170,d);
+    if(ice>72){r=gg=222;b=236}
+  }
+  DAY[k*3]=r;DAY[k*3+1]=gg;DAY[k*3+2]=b;
+  const cw=fbm(x*2+40,y*2,z*2,2);
+  const cv=fbm(x*3.2+cw*2.2,y*5+cw,z*3.2,5);
+  CLD[k]=255*ss(.5,.7,cv)*.9;
+ }}
+const R=N/2,tilt=.41,ct=Math.cos(tilt),st=Math.sin(tilt);
+let sx=.8,sy=-.18,sz=-.55;const sn=Math.hypot(sx,sy,sz);sx/=sn;sy/=sn;sz/=sn;
+const idx=[],LON=[],ROW=[],DAYF=[],SHD=[],RIM=[];
+for(let py=0;py<N;py++)for(let px=0;px<N;px++){
+  const nx=(px+.5-R)/R,ny=(R-py-.5)/R,q=nx*nx+ny*ny;if(q>1)continue;
+  const nz=Math.sqrt(1-q),d=nx*sx+ny*sy+nz*sz;
+  const y2=ny*ct-nx*st,x2=nx*ct+ny*st;
+  const lat=Math.asin(Math.max(-1,Math.min(1,y2))),lon=Math.atan2(x2,nz);
+  idx.push((py*N+px)*4);LON.push(lon/(2*PI)*TW);ROW.push(Math.min(TH-1,Math.floor((.5-lat/PI)*TH))*TW);
+  DAYF.push(ss(-.1,.18,d));SHD.push(.45+.75*Math.max(0,d));RIM.push(Math.pow(1-nz,2.6));
+}
+const img=g.createImageData(N,N),D=img.data,M=idx.length;
+let rot=0,last=0,vis=true;
+function draw(){
+  const o1=rot*TW,o2=rot*1.15*TW;
+  for(let n=0;n<M;n++){
+    const row=ROW[n];let u=(LON[n]+o1)%TW;if(u<0)u+=TW;let u2=(LON[n]+o2)%TW;if(u2<0)u2+=TW;
+    const k=row+(u|0),kc=row+(u2|0),p=k*3,df=DAYF[n],sh=SHD[n],ca=CLD[kc]/255;
+    let r=DAY[p]*sh,gg=DAY[p+1]*sh,b=DAY[p+2]*sh;
+    r=l3(r,255*sh,ca);gg=l3(gg,255*sh,ca);b=l3(b,255*sh,ca);
+    const city=CITY[k]*1.25*(1-ca*.8)*(1-df);
+    let nr=6+DAY[p]*.05+city,ng=12+DAY[p+1]*.06+city*.72,nb=30+DAY[p+2]*.12+city*.3;
+    nr+=ca*14;ng+=ca*18;nb+=ca*30;
+    const rim=RIM[n]*(.25+df*.9),i=idx[n];
+    D[i]=l3(nr,r,df)+rim*90;D[i+1]=l3(ng,gg,df)+rim*160;D[i+2]=l3(nb,b,df)+rim*255;D[i+3]=255;
+  }
+  g.putImageData(img,0,0);
+}
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function loop(t){if(vis&&t-last>80){rot+=(t-last)/1000/180;last=t;draw()}requestAnimationFrame(loop)}
+draw();
+document.getElementById('track').addEventListener('scroll',e=>{vis=e.target.scrollLeft<CH[0].O+innerWidth},{passive:true});
+if(!reduce)requestAnimationFrame(t=>{last=t;loop(t)});
+}
+}
+
+/* ---------- fit the text panels between the top bar and the controls ---------- */
+function fitPanels(){
+  const W=innerWidth,H=innerHeight,st=document.body.style;
+  END_W=W<900?W:Math.max(900,W);TOTAL=endX+END_W;world.style.width=TOTAL+'px';
+  const pill=$('hl').getBoundingClientRect().bottom,hud=Math.max(pill,$('hr').getBoundingClientRect().bottom),low=H-$('hb').getBoundingClientRect().top;
+  st.setProperty('--tt',hud+10+'px');st.setProperty('--bb',low+10+'px');
+  document.querySelectorAll('.hero,.gate,.end').forEach(e=>{
+    const end=e.classList.contains('end');if(end){e.style.width=END_W+'px';e.classList.remove('tight')}
+    const t=(W<=480&&!end?pill:hud)+12,b=low+12,room=H-t-b;
+    e.style.setProperty('--pt',t+'px');e.style.setProperty('--pb',b+'px');
+    const tall=()=>{const k=[...e.children].map(c=>c.getBoundingClientRect()).filter(q=>q.height);return Math.max(...k.map(q=>q.bottom))-Math.min(...k.map(q=>q.top))};
+    let k=1;e.style.setProperty('--k',k);
+    if(end&&tall()>room)e.classList.add('tight');
+    while(tall()>room&&k>.77){k-=.04;e.style.setProperty('--k',k)}
+  });
+}
+
+/* ---------- label placement: every card finds a free spot ---------- */
+function layoutCards(){
+  fitPanels();
+  const vh=innerHeight,ly=vh*.52,sl=track.scrollLeft,obs=[];
+  const top=Math.max(96,Math.max($('hl').getBoundingClientRect().bottom,$('hr').getBoundingClientRect().bottom)+12),bot=Math.min(vh-74,$('hb').getBoundingClientRect().top-12);
+  const add=(b,p=8)=>obs.push({l:b.left+sl-p,r:b.right+sl+p,t:b.top-p,b:b.bottom+p});
+  document.querySelectorAll('.note,.zl,.brk,.brk em,.card.big,.b.moon,.gate>*,.hero>*,.end>*').forEach(e=>add(e.getBoundingClientRect()));
+  const cards=[...document.querySelectorAll('.card:not(.big)')];
+  cards.forEach(c=>{c.classList.remove('up','dn','sd','cmp');c.style.top='';c.style.left=c.dataset.x+'px';c.style.paddingTop=c.style.paddingBottom='0px';c.classList.add('dn')});
+  const dims=cards.map(c=>({c,x:+c.dataset.x,r:+c.dataset.r,w:c.offsetWidth,h:c.offsetHeight}));
+  dims.sort((a,b)=>a.x-b.x);
+  const hit=(q)=>{let a=0;for(const o of obs){if(o.r<q.l||o.l>q.r||o.b<q.t||o.t>q.b)continue;a+=(Math.min(o.r,q.r)-Math.max(o.l,q.l))*(Math.min(o.b,q.b)-Math.max(o.t,q.t))}return a};
+  const place=(d)=>{
+    const base=d.r+22;let best=null;
+    if(d.r>40){const q={l:d.x+d.r+18,r:d.x+d.r+18+d.w,t:ly-d.h/2,b:ly+d.h/2};if(q.t>=top&&q.b<=bot){const a=hit(q);best={s:'sd',off:0,q,a}}}
+    if(best&&best.a===0)return best;
+    for(let e=0;e<vh;e+=16){
+      const cands=[];
+      const upOff=base+e,upT=ly-upOff-d.h,gp=innerWidth>=900&&d.c.querySelector('.gpic');if(upT-(gp?gp.offsetHeight-16:0)>=top)cands.push({s:'up',off:upOff,q:{l:d.x,r:d.x+d.w,t:upT,b:ly-upOff}});
+      const dnOff=base+e,dnB=ly+dnOff+d.h;if(dnB<=bot&&!gp)cands.push({s:'dn',off:dnOff,q:{l:d.x,r:d.x+d.w,t:ly+dnOff,b:dnB}});
+      if(!cands.length)break;
+      for(const k of cands){const a=hit(k.q);if(!best||a<best.a)best={...k,a};if(a===0)return best}
+    }
+    return best;
+  };
+  for(const d of dims){
+    d.c.classList.remove('cmp');
+    let best=place(d);
+    if((!best||best.a>0)&&d.c.querySelector('span')){d.c.classList.add('cmp');d.h=d.c.offsetHeight;d.w=d.c.offsetWidth;const b2=place(d);if(b2&&(!best||b2.a<best.a))best=b2;else if(best){d.c.classList.remove('cmp')}}
+    if(!best||best.a>0){ // make room: drop asides in the way, then slide sideways
+      const cand=best;
+      let ok=null;
+      for(let dx=0;dx<=420&&!ok;dx+=14){const x=d.x+dx;
+        for(const t of [ly-d.r-22-d.h,ly+d.r+22,top,bot-d.h,Math.max(top,Math.min(bot-d.h,ly-d.h/2))]){
+          if(t<top-1||t+d.h>bot+1)continue;
+          if(t<ly+d.r+4&&t+d.h>ly-d.r-4&&dx<(d.c.classList.contains('grp')?72:d.r+18))continue;
+          const q={l:x,r:x+d.w,t,b:t+d.h};if(hit(q)===0){ok={s:'sd',off:0,q,a:0,x};break}}}
+      if(ok)best=ok;else best=cand;
+    }
+    if(!best)best={s:'up',off:d.r+22,q:{l:d.x,r:d.x+d.w,t:ly-d.r-22-d.h,b:ly-d.r-22}};
+    d.c.classList.remove('dn');d.c.classList.add(best.s);
+    if(best.s==='sd'){d.c.style.left=best.q.l+'px';d.c.style.top=best.q.t+'px'}
+    else{d.c.style.left=d.x+'px';d.c.style.top='';d.c.style[best.s==='up'?'paddingBottom':'paddingTop']=best.off+'px'}
+    d.c.style.zIndex=Math.max(1,20-Math.round(best.off/40));
+    obs.push({l:best.q.l-8,r:best.q.r+8,t:best.q.t-8,b:best.q.b+8});
+  }
+}
+layoutCards();
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(layoutCards);
+let lt=0;addEventListener('resize',()=>{clearTimeout(lt);lt=setTimeout(layoutCards,150)});
+try{paintPortraits()}catch(_){}
+addEventListener('resize',()=>{sizeSky();drawSky();VW=innerWidth;hud()});
+sizeSky();drawSky();hud();
+}
+</script>
+</body>
+</html>
